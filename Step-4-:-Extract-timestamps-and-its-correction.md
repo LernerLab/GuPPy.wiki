@@ -9,7 +9,7 @@
 
 5) Go to input paramters GUI, set the **removeArtifacts?** to 'True', save it to a file and run the cell corresponding to **Extract timestamps and its correction** again.
 
-6) After Artifacts removal, control and signal plots will look as shown below. Please note that the plot is plotted by just concatenating all the selected chunks. <br>
+6) After Artifacts removal, control and signal plot will look as shown below. Please note that the plot is plotted by just concatenating all the selected chunks. <br>
 ![alt-text](https://github.com/LernerLab/GuPPy/blob/main/GuPPy/images/control_signal_artifacts_removal.png)
 
 7) In artifacts removal, ΔF/F is calculated for all the chunks separately. All the chunks are concatenated together to get a final ΔF/F trace. Using this final ΔF/F trace, z-score is computed.
