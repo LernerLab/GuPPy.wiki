@@ -1,5 +1,4 @@
 # GuPPy - Guided Photometry Analysis in Python, a free and open-source FP analysis tool.
-***
 
 * Step 1 : Save Input Parameters using Input Parameters GUI 
 * Step 2 : Save storenames using Storenames GUI
