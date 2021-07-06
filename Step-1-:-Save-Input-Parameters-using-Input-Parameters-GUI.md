@@ -1,5 +1,3 @@
-## Step 1 : Save Input Parameters using Input Parameters GUI
-
 1. Open [runFiberPhotometryAnalysis.ipynb](https://github.com/LernerLab/GuPPy/blob/main/GuPPy/runFiberPhotometryAnalysis.ipynb) in the Jupyter notebook and user will see instructions on it about how to open the Input Parameters GUI. Instructions to open Jupyter notebook is provided in [Installation Instructions](https://github.com/LernerLab/GuPPy#installation-instructions)
 
 2. Instructions to open Input Parameters GUI is provided in the file [runFiberPhotometryAnalysis.ipynb](https://github.com/LernerLab/GuPPy/blob/main/GuPPy/runFiberPhotometryAnalysis.ipynb)
