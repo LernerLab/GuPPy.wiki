@@ -5,4 +5,4 @@
 * Step 3 : [Read raw data](https://github.com/LernerLab/GuPPy/wiki/Step-3-:-Read-raw-data)
 * Step 4 : [Extract timestamps and its correction](https://github.com/LernerLab/GuPPy/wiki/Step-4-:-Extract-timestamps-and-its-correction)
 * Step 5 : Compute PSTH 
-* Step 6 : Visulization
+* Step 6 : Visualization
