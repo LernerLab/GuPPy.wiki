@@ -25,7 +25,7 @@
   b) Move cursor to end point and hit any key. A line will appear marking end location.<br>
   c) Repeat as needed for "chunks" of data to keep.<br>
   d) Close window.<br>
-  * Set removeArtifacts to 'True'<br>
-  * Save Input Parameters file and run Step 4 again<br>
+  e) Set removeArtifacts to 'True'<br>
+  f) Save Input Parameters file and run Step 4 again<br>
 * Step 5 : [Compute PSTH](https://github.com/LernerLab/GuPPy/wiki/Step-5-:-Compute-PSTH)
 * Step 6 : [Visualization](https://github.com/LernerLab/GuPPy/wiki/Step-6-:-Visualization)
