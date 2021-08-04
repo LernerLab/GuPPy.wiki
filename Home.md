@@ -1,7 +1,7 @@
 # GuPPy - Guided Photometry Analysis in Python
 
 * Step 1 : [Save Input Parameters using Input Parameters GUI](https://github.com/LernerLab/GuPPy/wiki/Step-1-:-Save-Input-Parameters-using-Input-Parameters-GUI)
-> 1. Navigate to data location (using down arrow) and select one or more folders to analyze 
+> > 1. Navigate to data location (using down arrow) and select one or more folders to analyze 
 > 2. Select appropriate options and save to file by clicking on 'Save' button<br>
 _Note: removeArtifacts should be set to 'False' initially_
 
