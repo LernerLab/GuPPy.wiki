@@ -28,6 +28,12 @@
 * Step 5 : [Compute PSTH](https://github.com/LernerLab/GuPPy/wiki/Step-5-:-Compute-PSTH)<br>
   * Click PSTH Computation button to run this step<br>
   * This step also involves Group Analysis<br>
-  **Group Analysis : **
-    
-* Step 6 : [Visualization](https://github.com/LernerLab/GuPPy/wiki/Step-6-:-Visualization)
+  **Group Analysis :**<br>
+    1. After running each individual dataset through processing above, go to Group Analysis section of the GUI<br>
+    2. Navigate to analyzed data locations and select data to be averaged<br>
+    3. Select appropriate options and save to file by clicking on 'Save' button<br>
+       _Note : Set AverageforGroup to 'True'_<br>
+    4. Run Step 5 again<br>
+* Step 6 : [Visualization](https://github.com/LernerLab/GuPPy/wiki/Step-6-:-Visualization)<br>
+  * Click on Open Visualization GUI to visualize the analyzed results
+  * There are tabs for PSTHs and Heat Maps. Figures can be exported as png or svg
