@@ -6,7 +6,7 @@
 
 4. The peak is found between the peak parameters set by the user in the Input Parameters GUI.
 
-5. Area under curve for the PSTH mean trace is computed using the trapezoidal method, beginning from the start time (user-defined) and continuing until the average value of the PSTH vector goes below baseline and remains below the baseline for 0.5 seconds or till the user-defined end point time (whichever comes first).
+5. Area under curve for the PSTH mean trace is computed using the trapezoidal method, beginning from the start time (user-defined) till the user-defined end point time.
 
 6. All the outputs in this step are either saved in 'csv' or 'h5' format which makes it easy for user to access it in other programming languages.
 
