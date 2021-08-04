@@ -1,4 +1,7 @@
-1. Open [runFiberPhotometryAnalysis.ipynb](https://github.com/LernerLab/GuPPy/blob/main/GuPPy/runFiberPhotometryAnalysis.ipynb) in the Jupyter notebook and user will see instructions on it about how to open the Input Parameters GUI. Instructions to open Jupyter notebook is provided in [Installation Instructions](https://github.com/LernerLab/GuPPy#installation-instructions)
+1. Input Parameters GUI can be opened by executing the following the following command in the terminal window or Anaconda prompt window
+```
+panel serve --show savingInputParameters.ipynb
+```
 
 2. Instructions to open Input Parameters GUI is provided in the file [runFiberPhotometryAnalysis.ipynb](https://github.com/LernerLab/GuPPy/blob/main/GuPPy/runFiberPhotometryAnalysis.ipynb)
 
