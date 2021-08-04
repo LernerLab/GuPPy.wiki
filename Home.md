@@ -19,12 +19,15 @@
   * Click Extract timestamps and its correction button to run this step<br>
   * This step also involves artifacts removal (skip if unnecessary)<br><br>
   **Remove Artifacts :** <br>
-    a) Select data to be analyzed by moving the cursor (on either control or signal trace) to desired start point and hitting any key. A line will appear marking this location.<br>
-    b) Move cursor to end point and hit any key. A line will appear marking end location.<br>
-    c) Repeat as needed for "chunks" of data to keep.<br>
-    d) Close window.<br>
-    e) Set removeArtifacts to 'True'<br>
-    f) Save Input Parameters file and run Step 4 again<br>
+    1. Select data to be analyzed by moving the cursor (on either control or signal trace) to desired start point and hitting any key. A line will appear marking this location.<br>
+    2. Move cursor to end point and hit any key. A line will appear marking end location.<br>
+    3. Repeat as needed for "chunks" of data to keep.<br>
+    4. Close window.<br>
+    5. Set removeArtifacts to 'True'<br>
+    6. Save Input Parameters file and run Step 4 again<br>
 * Step 5 : [Compute PSTH](https://github.com/LernerLab/GuPPy/wiki/Step-5-:-Compute-PSTH)<br>
-  * Click PSTH Computation button to run this step
+  * Click PSTH Computation button to run this step<br>
+  * This step also involves Group Analysis<br>
+  **Group Analysis : **
+    
 * Step 6 : [Visualization](https://github.com/LernerLab/GuPPy/wiki/Step-6-:-Visualization)
