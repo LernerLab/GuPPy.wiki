@@ -3,17 +3,15 @@
 panel serve --show savingInputParameters.ipynb
 ```
 
-2. Instructions to open Input Parameters GUI is provided in the file [runFiberPhotometryAnalysis.ipynb](https://github.com/LernerLab/GuPPy/blob/main/GuPPy/runFiberPhotometryAnalysis.ipynb)
+2. When user opens Input Parameters GUI, select all the appropriate options required for their analysis and click on the save button. 
 
-3. When user opens Input Parameters GUI, select all the appropriate options required for their analysis and click on the save button. 
-
-4. When user saves the Input Parameters, the location of the input parameters file will reflect as shown in the screenshot below.<br>
+3. When user saves the Input Parameters, the location of the input parameters file will reflect as shown in the screenshot below.<br>
 
 ![alt-text](https://github.com/LernerLab/GuPPy/blob/main/GuPPy/images/Input_Parameters.png)
 
-5. In the above screenshot, two folders which have TDT files for two different recording sessions are selected. User can select multiple folders or single**** folder for doing the analysis.
+4. In the above screenshot, two folders which have TDT files for two different recording sessions are selected. User can select multiple folders or single**** folder for doing the analysis.
 
-6. Input Parameters Options Explanation. <br>
+5. Input Parameters Options Explanation. <br>
 
 * Combine Data? : Make this parameter **True** if user wants to combine the data, especially when there is two different data files for the same recording session.
 * Eliminate first few seconds : It is the parameter to cut out first x seconds from the data. Default is 1 seconds.
