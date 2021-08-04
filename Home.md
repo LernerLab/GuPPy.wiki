@@ -1,9 +1,9 @@
 # GuPPy - Guided Photometry Analysis in Python
 
 * Step 1 : [Save Input Parameters using Input Parameters GUI](https://github.com/LernerLab/GuPPy/wiki/Step-1-:-Save-Input-Parameters-using-Input-Parameters-GUI)
-1. Navigate to data location (using down arrow) and select one or more folders to analyze 
-2. Select appropriate options and save to file by clicking on 'Save' button<br>
-_Note: removeArtifacts should be set to 'False' initially_
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1. Navigate to data location (using down arrow) and select one or more folders to analyze 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2. Select appropriate options and save to file by clicking on 'Save' button<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_Note: removeArtifacts should be set to 'False' initially_
 
 * Step 2 : [Save storenames using Storenames GUI](https://github.com/LernerLab/GuPPy/wiki/Step-2-:-Save-storenames-using-Storenames-GUI)
 * Step 3 : [Read raw data](https://github.com/LernerLab/GuPPy/wiki/Step-3-:-Read-raw-data)
