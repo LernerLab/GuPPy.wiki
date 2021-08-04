@@ -20,7 +20,7 @@
   * Click Extract timestamps and its correction button to run this step<br>
   * This step involves getting rid of first few seconds and do timestamps correction<br>
   * It also involves artifacts removal (if present)<br>
-**Remove Artifacts :** <br>
+### Remove Artifacts : <br>
     a) Select data to be analyzed by moving the cursor (on either control or signal trace) to desired start point and hitting any key. A line will appear marking this location.<br>
     b) Move cursor to end point and hit any key. A line will appear marking end location.<br>
     c) Repeat as needed for "chunks" of data to keep.<br>
