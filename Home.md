@@ -27,7 +27,7 @@
     6. Save Input Parameters file and run Step 4 again<br>
 * Step 5 : [Compute PSTH](https://github.com/LernerLab/GuPPy/wiki/Step-5-:-Compute-PSTH)<br>
   * Click PSTH Computation button to run this step<br>
-  * This step also involves Group Analysis<br>
+  * This step also involves Group Analysis<br><br>
   **Group Analysis :**<br>
     1. After running each individual dataset through processing above, go to Group Analysis section of the GUI<br>
     2. Navigate to analyzed data locations and select data to be averaged<br>
