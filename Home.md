@@ -20,11 +20,11 @@
   * Click Extract timestamps and its correction button to run this step<br>
   * This step involves getting rid of first few seconds and do timestamps correction<br>
   * It also involves artifacts removal (if present)<br><br>
-  **Remove Artifacts :** <br>
-  * Select data to be analyzed by moving the cursor (on either control or signal trace) to desired start point and hitting any key. A line will appear marking this location.<br>
-  * Move cursor to end point and hit any key. A line will appear marking end location.<br>
-  * Repeat as needed for "chunks" of data to keep.<br>
-  * Close window.<br>
+**Remove Artifacts :** <br>
+  1) Select data to be analyzed by moving the cursor (on either control or signal trace) to desired start point and hitting any key. A line will appear marking this location.<br>
+  2) Move cursor to end point and hit any key. A line will appear marking end location.<br>
+  3) Repeat as needed for "chunks" of data to keep.<br>
+  4) Close window.<br>
   * Set removeArtifacts to 'True'<br>
   * Save Input Parameters file and run Step 4 again<br>
 * Step 5 : [Compute PSTH](https://github.com/LernerLab/GuPPy/wiki/Step-5-:-Compute-PSTH)
