@@ -9,7 +9,7 @@ panel serve --show savingInputParameters.ipynb
 
 ![alt-text](https://github.com/LernerLab/GuPPy/blob/main/GuPPy/images/Input_Parameters.png)
 
-4. In the above screenshot, two folders which have TDT files for two different recording sessions are selected. User can select multiple folders or single**** folder for doing the analysis.
+4. In the above screenshot, two folders which have TDT files for two different recording sessions are selected. User can select multiple folders or single folder for doing the analysis.
 
 5. Input Parameters Options Explanation. <br>
 
