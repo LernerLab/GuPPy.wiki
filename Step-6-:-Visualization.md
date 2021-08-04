@@ -1,4 +1,4 @@
-1. After the analysis is done, return to Input Parameters GUI and click on **Open Visualization GUI**.
+1. After the analysis is done, click on the button **Open Visualization GUI**.
 
 2. Visualization GUI window will pop up. In the Visualization GUI window, there are two tabs PSTH and Heat Map.
 
@@ -10,6 +10,8 @@
 5. Heat Map tab will look as shown below. In the Heat Map tab, user can visualize heatmaps for all the events. User can change colormaps of heatmap and also change the size of the plot. <br>
 ![alt-text](https://github.com/LernerLab/GuPPy/blob/main/GuPPy/images/Visualization_Heatmap.png)
 
-6. All the plots can be saved in either 'png', 'svg' or both formats.
+6. For better and accurate viewing of your heat-maps, we recommend to use either of these four colormaps : Plasma, Magma, Inferno or Viridis. By default, GuPPy selects Plasma for the heat-maps.
+_Note : User can do some digging about which colormap is more suitable by reading some documentation like (colormap guide)[http://holoviews.org/user_guide/Colormaps.html, https://arxiv.org/abs/1509.03700] online._
+7. All the plots can be saved in either 'png', 'svg' or both formats.
 
-7. To visualize the results of Group Analysis (after the Group Analysis is done), set the parameter **Visualize Average Results?** to **True**, save it and open the Visualization GUI window. 
+8. To visualize the results of Group Analysis (after the Group Analysis is done), set the parameter **Visualize Average Results?** to **True**, save it and open the Visualization GUI window. 
