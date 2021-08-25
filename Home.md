@@ -5,6 +5,7 @@
   * Select appropriate options and save to file by clicking on 'Save' button<br>
   * Whenever options are changed in the process, save to file by clicking on 'Save' button<br>
   _Note: removeArtifacts should be set to 'False' initially_
+  * [Explaining Input Parameters GUI tutorial video](https://youtu.be/A3wfkG4n7J8)
 
 * Step 2 : [Save storenames using Storenames GUI](https://github.com/LernerLab/GuPPy/wiki/Step-2-:-Save-storenames-using-Storenames-GUI)<br>
   * Click Open Storenames GUI button<br>
@@ -19,7 +20,7 @@
 * Step 4 : [Extract timestamps and its correction](https://github.com/LernerLab/GuPPy/wiki/Step-4-:-Extract-timestamps-and-its-correction)<br>
   * Click Extract timestamps and its correction button to run this step<br>
   * This step also involves artifacts removal (skip if unnecessary)<br><br>
-  **Remove Artifacts :** <br>
+  **Remove Artifacts :**  [Artifacts Removal tutorial video](https://youtu.be/OKiRZZxKj6Y)<br> 
     1. Select data to be analyzed by moving the cursor (on either control or signal trace) to desired start point and hitting any key. A line will appear marking this location.<br>
     2. Move cursor to end point and hit any key. A line will appear marking end location.<br>
     3. Repeat as needed for "chunks" of data to keep.<br>
