@@ -22,7 +22,7 @@
   * This step also involves artifacts removal (skip if unnecessary)<br><br>
   **Remove Artifacts :**  [Artifacts Removal tutorial video](https://youtu.be/OKiRZZxKj6Y)<br> 
     1. Select data to be analyzed by moving the cursor (on either control or signal trace) to desired start point and hitting any key. A line will appear marking this location.<br>
-    2. Move cursor to end point and hit any key. A line will appear marking end location.<br>
+    2. Move cursor to end point and hit 'Space' key. A line will appear marking end location.<br>
     3. Repeat as needed for "chunks" of data to keep.<br>
     4. Close window.<br>
     5. Set removeArtifacts to 'True'<br>
