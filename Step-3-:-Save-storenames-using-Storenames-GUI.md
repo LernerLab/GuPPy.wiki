@@ -6,8 +6,16 @@ b. On the left, the folder name is displayed along with some basic instructions 
 
 c. Select all the relevant storenames for analysis by adding them to the list on the right using the '>>' button. Add the storenames for all your fiber photometry data (signal and control channels) and for any timestamps you want to use for making PSTHs.
 
-d. Save the storenames to a file by clicking 'Save' at the bottom of the window. After clicking save, the GUI window will look like the screenshot below <br>
+d. Click 'Select Storenames' below your list to populate the 'Selected Storenames' window below.
+
+e. Follow the example provided in the instructions on the left to enter more interpretable names for your storenames. _Note: You must name your signal and control channels consistently for the analysis to work properly, following the naming conventions noted in the instructions on the left. Timestamps can be saved using any convention._
+
+f. Select whether you are creating a new storeslist file or need to overwrite a previous file.
+
+g. Save by clicking 'Save' at the bottom of the window. After clicking save, the GUI window will look like the screenshot below, populating the 'Location to Stores List file' field. <br>
 ![alt-text](https://github.com/LernerLab/GuPPy/blob/main/GuPPy/images/Storenames_GUI.png)
+
+
 
 e. Click to load storenames <br>
 
