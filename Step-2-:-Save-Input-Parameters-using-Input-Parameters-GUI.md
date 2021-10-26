@@ -30,7 +30,11 @@ e. Input Parameters Options Explanation: <be>
 
 * _removeArtifacts?_ : Make this parameter **True** if there are artifacts you would like to remove. This parameter should initially be set as **False**
 
-* _PSTH Parameters_ : To plot peri-stimulus/event time histograms (PSTHs), set the window of time you would like to look at around each timestamp by entering the seconds before the timestamp to include (default is 10) and the seconds after (default is 20). The time interval parameter determine how far apart two timestamps must be to be counted (default is 2 seconds, so for example, if there are two timestamps that are only 1 s apart in your data, only the first of these will be used in calculation of the PSTH).
+* _PSTH Parameters_ : To plot peri-stimulus/event time histograms (PSTHs), set the window of time you would like to look at around each timestamp by entering the seconds before the timestamp to include (default is 10) and the seconds after (default is 20). The time interval parameter determines how far apart two timestamps must be to be counted (default is 2 seconds, so for example, if there are two timestamps that are only 1s apart in your data, only the first of these will be used in calculation of the PSTH if the time interval is set to 2).
+
+* _Baseline Parameters_ : If values are entered here, GuPPy will do a baseline correction for each trial to be included in the PSTH, using the specified time window as the baseline period. The default is to use the 5s before the timestamp (-5s to 0s). The baseline time window must be within the PSTH time window selected above.
+
+* _Peak Parameters_ : GuPPy can find peaks in the PSTH trace within 5 separate specified windows. For example, it is initially set to find the peak value from -5-0s, 0-3s, and 5-10s.
 
 **Under Group Analysis:**
 
