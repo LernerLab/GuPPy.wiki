@@ -5,7 +5,7 @@ b. After identifying folders of data to analyze, there are a number of input par
 c. After clicking 'Save to file', the file location will be displayed in the 'Location to Input Parameters' box underneath the 'Save to file' button as shown in the screenshot below <br>
 
 * If you change any options throughout the analysis, click the 'Save' button again to update the Input Parameters <br>
-_Note: removeArtifacts should be set to 'False' initially_
+_Note: removeArtifacts should be set to 'False' initially until you determine if there are artifacts requiring removal_
 
 ![alt-text](https://github.com/LernerLab/GuPPy/blob/main/GuPPy/images/Input_Parameters_Individual.png)
 
