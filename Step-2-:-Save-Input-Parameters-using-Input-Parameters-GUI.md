@@ -1,0 +1,37 @@
+a. In the individual analysis section of the GUI, navigate to data location (using down arrow) and select one or more folders to analyze <br>
+
+b. Select appropriate options and save to file by clicking on 'Save' button <br>
+
+c. After clicking 'Save', the file location will be displayed in the "Location to Input Parameters' box as shown below <br>
+
+* If you change any options throughout the analysis, click the 'Save' button again to update the Input Parameters <br>
+_Note: removeArtifacts should be set to 'False' initially_
+
+![alt-text](https://github.com/LernerLab/GuPPy/blob/main/GuPPy/images/Input_Parameters_Individual.png)
+
+d. As shown in the screenshot, multiple recording sessions can be analyzed simultaneously if desired <br>
+_Note: selecting too many files at once may slow down processing speed_
+
+e. Input Parameters Options Explanation: <br>
+
+* _Combine Data?_ : Make this parameter **True** if you want to combine multiple files, for example when a recording was stopped and restarted mid-session
+
+* _Eliminate first few seconds_ : This parameter eliminates the first x seconds from the data. Default is 1 seconds
+
+* _z_score and/or ΔF/F? (PSTH)_ : This parameter determines whether z-score, ΔF/F, or both will be used to generate peri-stimulus time histograms (PSTHs)
+
+* _z_score and/or ΔF/F? (transients)_ : This parameter determines whether z-score, ΔF/F, or both will be used for transients detection
+
+* _z-score plot and/or ΔF/F plot?_ : This parameter which determines whether data will be plotted as z-score,  ΔF/F plot, or both during analysis
+
+* _Moving Window for transients detection (int)_ : Transients in the z-score and/or ΔF/F are detected using this moving window. Default is 15 seconds
+
+* _removeArtifacts?_ : Make this parameter **True** if there are artifacts you would like to remove. This parameter should initially be set as **False**
+
+* _Average Group?_ : Make this parameter **True** to find the average of multiple recording sessions
+
+* _z-score or ΔF/F? (for visualization)_ : This parameter determines whether data will be plotted as z-score, ΔF/F, or both during visualization (in Visualization GUI)
+
+* _Visualize Average Results?_ : Make this parameter **True** to visualize the average analysis results, if averaging multiple recordings 
+
+**[Step 2 Video Reference: Explaining Input Parameters GUI tutorial video](https://youtu.be/A3wfkG4n7J8)**
