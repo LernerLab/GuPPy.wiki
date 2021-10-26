@@ -30,7 +30,7 @@ c. After clicking 'Save', the file location will be displayed in the "Location t
 * If you change any options throughout the analysis, click the 'Save' button again to update the Input Parameters <br>
 _Note: removeArtifacts should be set to 'False' initially_
 
-![alt-text](https://github.com/LernerLab/GuPPy/blob/main/GuPPy/images/Input_Parameters.png)
+![alt-text](https://github.com/LernerLab/GuPPy/blob/main/GuPPy/images/Input_Parameters_Individual.png)
 
 d. In the above screenshot, two folders which have TDT files for two different recording sessions are selected. User can select multiple folders or single folder for doing the analysis <br>
 
