@@ -2,7 +2,7 @@ a. In the individual analysis section of the GUI, navigate to the folder where y
 
 b. After identifying folders of data to analyze, there are a number of input paraments to specify based on what you would like to do. See below ('e') for an explanation of the different parameters you can set. Once you have selected your preferred options, save your Input Parameters file by clicking on the blue 'Save to file' button at the left hand side of the window. <br>
 
-c. After clicking 'Save to file', the file location will be displayed in the "Location to Input Parameters' box as shown below <br>
+c. After clicking 'Save to file', the file location will be displayed in the "Location to Input Parameters' box as shown in the screenshot below <br>
 
 * If you change any options throughout the analysis, click the 'Save' button again to update the Input Parameters <br>
 _Note: removeArtifacts should be set to 'False' initially_
