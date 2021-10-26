@@ -11,3 +11,5 @@ b. After execution of this step, PSTH will be computed for each event.
 - Area under curve for the PSTH mean trace is computed using the trapezoidal method, beginning from the start time (user-defined) till the user-defined end point time
 
 - All the outputs in this step are either saved in 'csv' or 'h5' format which makes it easy for user to access it in other programming languages
+
+**[Step 6 Video Reference: Group Analysis steps tutorial video](https://youtu.be/9JYt5k1zguw)** <br>
