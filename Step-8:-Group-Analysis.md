@@ -2,8 +2,21 @@ For Group Analysis (average of multiple recording sessions): <br>
 
 _**Steps 1-8 have to be completed for each individual folder/session before computing group averages**_ <br>
 
-1. Select all the folders for which you want to take the average in the Group Analysis section of Input Parameters GUI <br>
+1. Select all the folders for which you want to take the average in the Group Analysis section of Input Parameters GUI, the area highlighted with a red box on the screenshot below <br>
 
-2. Set the parameter **Average Group?** to **True** <br>
+![alt-text](https://github.com/LernerLab/GuPPy/blob/main/GuPPy/images/Input_Parameters_GroupAnalysis.png)
 
-3. Run the cell corresponding to **Data Analysis** again <br>
+2. In bar labeled 'Average Group? (bool), set the **Average Group?** parameter to **True** <br>
+
+3. In the Input Parameters GUI, Press 'Save to file' to save the group input parameters <br>
+
+4. Once saved, press the 'PSTH Computation' button on the Input Parameters GUI <br> 
+
+5. To visualize the results of the Group Analysis, at the bottom of the Input Paramters GUI, set the parameter **Visualize Average Results?** to **True**, save it and then click on 'Open Visualization GUI' <br>
+
+6. A new window will open with: 
+- Group PSTH mean trace plot
+- All the PSTH traces with group mean
+- Combined plots of group mean for multiple events
+
+**[Step 8 Video Reference: Group Analysis steps tutorial video](https://youtu.be/9JYt5k1zguw)** <br>
