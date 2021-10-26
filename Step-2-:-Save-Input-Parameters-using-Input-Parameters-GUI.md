@@ -30,6 +30,8 @@ e. Input Parameters Options Explanation: <be>
 
 * _removeArtifacts?_ : Make this parameter **True** if there are artifacts you would like to remove. This parameter should initially be set as **False**
 
+* _PSTH Parameters_ : To plot peri-stimulus/event time histograms (PSTHs), set the window of time you would like to look at around each timestamp by entering the seconds before the timestamp to include (default is 10) and the seconds after (default is 20). The time interval parameter determine how far apart two timestamps must be to be counted (default is 2 seconds, so for example, if there are two timestamps that are only 1 s apart in your data, only the first of these will be used in calculation of the PSTH).
+
 **Under Group Analysis:**
 
 * _Average Group?_ : Make this parameter **True** to find the average of multiple recording sessions. This parameter should be set to **False** until all your individual recording sessions have been analyzed. Come back to set it to True in Step 8: Group Analysis.
