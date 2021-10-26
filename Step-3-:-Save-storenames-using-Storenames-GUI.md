@@ -1,14 +1,17 @@
-a. Click on **Open Storenames GUI**. A separate 'Storenames GUI' window will pop up in a new tab for each folder selected for analysis. Save Storenames in all the windows <br>
+a. Click on **Open Storenames GUI**. A separate 'Storenames GUI' window will pop up in a new tab for each folder selected for analysis. Save Storenames in all the windows as described in the next steps. <br>
 
-b. When user opens the Storenames GUI, all the basic instructions to save the storenames are provided in the GUI window itself <br> 
-- If user is using 'csv' files as the input, the names of those files will be reflected as storenames 
+b. On the left, the folder name is displayed along with some basic instructions to save the storenames. Available storenames within the folder are auto-populated in a list. You need to select which of these storenames are to be analyzed from this folder <be> 
+- if you used TDT Synapses to record data, these are the storenames you named in Synapse
+- if you used 'csv' files as the input, the storenames are the names of the csv files you provided 
 
-c. Select all the relevant storenames for the analysis in the GUI and save it to a file. After clicking save, the GUI window will look like the screenshot below <br>
+c. Select all the relevant storenames for analysis by adding them to the list on the right using the '>>' button. Add the storenames for all your fiber photometry data (signal and control channels) and for any timestamps you want to use for making PSTHs.
+
+d. Save the storenames to a file by clicking 'Save' at the bottom of the window. After clicking save, the GUI window will look like the screenshot below <br>
 ![alt-text](https://github.com/LernerLab/GuPPy/blob/main/GuPPy/images/Storenames_GUI.png)
 
-d. Click to load storenames <br>
+e. Click to load storenames <br>
 
-e. Enter names of storenames as you want them to appear (using convention detailed in GUI) <br>
+f. Enter names of storenames as you want them to appear (using convention detailed in GUI) <br>
 - After your first use, GuPPy will remember your choices for previous saved storenames and generate a pop up menu to easily reselect them <br>
 
 > _Note: There may be instances where you want to use a specific storename more than once. If that is the case:_
@@ -26,8 +29,8 @@ e. Enter names of storenames as you want them to appear (using convention detail
 ```
 
 
-f. Select to 'create new' or 'overwrite' (for re-analysis) <br>
+g. Select to 'create new' or 'overwrite' (for re-analysis) <br>
 
-g. Click 'Save' <br>
+h. Click 'Save' <br>
 
-h. Close GUI <br>
+i. Close GUI <br>
