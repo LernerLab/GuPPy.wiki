@@ -2,12 +2,17 @@ a. After the analysis is done, click on the button **Open Visualization GUI** <b
 
 b. Visualization GUI window will pop up. In the Visualization GUI window, there are two tabs PSTH and Heat Map <br>
 
-c. PSTH tab will look as shown below. In the PSTH tab, user can visualize a) PSTH mean trace plot, b) All the PSTH traces with mean and c) combined plots for multiple events  <br>
+c. PSTH tab will look as shown below. In the PSTH tab, user can visualize: <br>
+* PSTH mean trace plot 
+* All the PSTH traces with mean
+* Combined plots for multiple events  <br>
+
 ![alt-text](https://github.com/LernerLab/GuPPy/blob/main/GuPPy/images/Visualization_PSTH.png)
 
 d. In the PSTH tab, user can change the y-label of the plots. The range of x-axis & y-axis and size of the plot can also be customized <br>
 
 e. Heat Map tab will look as shown below. In the Heat Map tab, user can visualize heatmaps for all the events. User can change colormaps of heatmap and also change the size of the plot <br>
+
 ![alt-text](https://github.com/LernerLab/GuPPy/blob/main/GuPPy/images/Visualization_Heatmap.png)
 
 f. For better and accurate viewing of your heat-maps, we recommend to use either of these four colormaps : Plasma, Magma, Inferno or Viridis <br>
