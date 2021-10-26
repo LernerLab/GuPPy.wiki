@@ -1,6 +1,6 @@
 # GuPPy - Guided Photometry Analysis in Python
 
-* Installation Instructions can be found via this link: [GuPPy Installation](https://github.com/LernerLab/GuPPy/blob/main/README.md) <br>
+* GuPPy installation instructions can be found via this link: [GuPPy Installation](https://github.com/LernerLab/GuPPy/blob/main/README.md) <br>
 
 ## [Step 1: Running GuPPy (after installation)](https://github.com/LernerLab/GuPPy/wiki/Step-1-:-Running-GuPPy-(after-installation)) <br>
 
