@@ -1,6 +1,6 @@
 # GuPPy - Guided Photometry Analysis in Python
 
-## [Step 1: Running GuPPy (after installation)] (https://github.com/LernerLab/GuPPy/wiki/Step-1-:-Running-GuPPy-(after-installation)) <br>
+## [Step 1: Running GuPPy (after installation)](https://github.com/LernerLab/GuPPy/wiki/Step-1-:-Running-GuPPy-(after-installation)) <br>
 
 ## Step 2 : Save Input Parameters using Input Parameters GUI
 
