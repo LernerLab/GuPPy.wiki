@@ -2,9 +2,9 @@
 
 * GuPPy installation instructions can be found via this link: [GuPPy Installation](https://github.com/LernerLab/GuPPy/blob/main/README.md) <br>
 
-## [Step 1: Running GuPPy (after installation)](https://github.com/LernerLab/GuPPy/wiki/Step-1-:-Running-GuPPy-(after-installation)) <br>
+### [Step 1: Running GuPPy (after installation)](https://github.com/LernerLab/GuPPy/wiki/Step-1-:-Running-GuPPy-(after-installation)) <br>
 
-## Step 2 : [Save Input Parameters using Input Parameters GUI](https://github.com/LernerLab/GuPPy/wiki/Step-2-:-Save-Input-Parameters-using-Input-Parameters-GUI)
+### [Step 2 : Save Input Parameters using Input Parameters GUI](https://github.com/LernerLab/GuPPy/wiki/Step-2-:-Save-Input-Parameters-using-Input-Parameters-GUI)
 
 ## Step 3 : Save storenames using Storenames GUI <br>
 
