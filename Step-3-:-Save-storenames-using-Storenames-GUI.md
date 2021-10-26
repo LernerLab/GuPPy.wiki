@@ -6,7 +6,7 @@ b. On the left, the folder name is displayed along with some basic instructions 
 
 c. Select all the relevant storenames for analysis by adding them to the list on the right using the '>>' button. Add the storenames for all your fiber photometry data (signal and control channels) and for any timestamps you want to use for making PSTHs.
 
-d. Click 'Select Storenames' below your list to populate the 'Selected Storenames' window below.
+d. Click 'Select Storenames' to populate the 'Selected Storenames' window below.
 
 e. Follow the example provided in the instructions on the left to enter more interpretable names for your storenames. <br> _Note: You must name your signal and control channels consistently for the analysis to work properly, following the naming conventions noted in the instructions on the left. Timestamps can be saved using any convention._ <br>
 - After your first use, GuPPy will remember your choices for previous saved storenames and generate a pop up menu to easily reselect them <be>
