@@ -12,7 +12,9 @@ _Note: removeArtifacts should be set to 'False' initially until you determine if
 d. As shown in the screenshot, multiple recording sessions can be analyzed simultaneously if desired <br>
 _Note: selecting too many files at once may slow down processing speed_
 
-e. Input Parameters Options Explanation: <br>
+e. Input Parameters Options Explanation: <be>
+
+**Under Individual Analysis:**
 
 * _Combine Data?_ : Make this parameter **True** if you want to combine multiple files, for example when a recording was stopped and restarted mid-session
 
@@ -28,7 +30,11 @@ e. Input Parameters Options Explanation: <br>
 
 * _removeArtifacts?_ : Make this parameter **True** if there are artifacts you would like to remove. This parameter should initially be set as **False**
 
+**Under Group Analysis:**
+
 * _Average Group?_ : Make this parameter **True** to find the average of multiple recording sessions
+
+**Under Visualization Parameters:**
 
 * _z-score or ΔF/F? (for visualization)_ : This parameter determines whether data will be plotted as z-score, ΔF/F, or both during visualization (in Visualization GUI)
 
