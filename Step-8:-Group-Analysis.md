@@ -18,5 +18,6 @@ _**Steps 1-8 have to be completed for each individual folder/session before comp
 - Group PSTH mean trace plot
 - All the PSTH traces with group mean
 - Combined plots of group mean for multiple events
+- _Note: Heatmaps created via Group Analysis will show plots where each row of the heatmap is the average for a single folder/session, aligned to a particular event, as indicated by the drop down menu named 'Event selector heatmap'_
 
 **[Step 8 Video Reference: Group Analysis steps tutorial video](https://youtu.be/9JYt5k1zguw)** <br>
