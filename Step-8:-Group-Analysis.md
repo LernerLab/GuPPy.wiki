@@ -1,6 +1,6 @@
 For Group Analysis (average of multiple recording sessions): <br>
 
-** Steps 1-8 have to be completed for each individual folder/session before computing group averages** <br>
+**Steps 1-8 have to be completed for each individual folder/session before computing group averages** <br>
 
 1. Select all the folders for which you want to take the average in the Group Analysis section of Input Parameters GUI <br>
 
