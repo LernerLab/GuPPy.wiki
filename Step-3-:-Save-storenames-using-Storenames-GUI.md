@@ -8,7 +8,8 @@ c. Select all the relevant storenames for analysis by adding them to the list on
 
 d. Click 'Select Storenames' below your list to populate the 'Selected Storenames' window below.
 
-e. Follow the example provided in the instructions on the left to enter more interpretable names for your storenames. _Note: You must name your signal and control channels consistently for the analysis to work properly, following the naming conventions noted in the instructions on the left. Timestamps can be saved using any convention._
+e. Follow the example provided in the instructions on the left to enter more interpretable names for your storenames. <br> _Note: You must name your signal and control channels consistently for the analysis to work properly, following the naming conventions noted in the instructions on the left. Timestamps can be saved using any convention._ <br>
+- After your first use, GuPPy will remember your choices for previous saved storenames and generate a pop up menu to easily reselect them <br>
 
 f. Select whether you are creating a new storeslist file or need to overwrite a previous file.
 
@@ -17,7 +18,7 @@ g. Save by clicking 'Save' at the bottom of the window. After clicking save, the
 
 
 
-e. Click to load storenames <br>
+
 
 f. Enter names of storenames as you want them to appear (using convention detailed in GUI) <br>
 - After your first use, GuPPy will remember your choices for previous saved storenames and generate a pop up menu to easily reselect them <br>
