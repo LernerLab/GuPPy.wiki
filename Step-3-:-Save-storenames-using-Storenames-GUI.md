@@ -1,4 +1,4 @@
-a. Click on **Open Storenames GUI**. A separate 'Storenames GUI' window will pop up for each folder selected. Save Storenames in all the windows <br>
+a. Click on **Open Storenames GUI**. A separate 'Storenames GUI' window will pop up in a new tab for each folder selected for analysis. Save Storenames in all the windows <br>
 
 b. When user opens the Storenames GUI, all the basic instructions to save the storenames are provided in the GUI window itself <br> 
 - If user is using 'csv' files as the input, the names of those files will be reflected as storenames 
