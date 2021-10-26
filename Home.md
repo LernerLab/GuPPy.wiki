@@ -19,12 +19,12 @@ c. Select all the relevant storenames for the analysis in the GUI and save it to
 d. Click to load storenames <br>
 
 e. Enter names of storenames as you want them to appear (using convention detailed in GUI) <br>
- > There may be instances where you want to use a specific storename more than once. If that is the case:
-> >  At the top, there is a bar named 'Select Storenames which you want more than once'. When you click that bar, a drop down menu will appear with all of the storenames from your collected data <br>
-> > Select the specific storename(s) that you want to use more than once <br>
-> > Below this bar, there is another bar named 'Number of times you want the above storename' <br>
-> > Write in the number of times you want to repeat the storename(s) <br>
-> > Here is an example scenario: let's say I have the storenames Dv1A, Dv2A, Dv3A. For this data, Dv1A represents the isosbestic control while Dv2A and Dv3A represent signal data from one brain area that has two different fluorescent indicators (ex dLight and RCaMP). Now, I want to treat Dv1A as my control channel for both Dv2A and Dv3A. Below is how I would save the storenames for this scenario:
+> There may be instances where you want to use a specific storename more than once. If that is the case:
+> - At the top, there is a bar named 'Select Storenames which you want more than once'. When you click that bar, a drop down menu will appear with all of the storenames from your collected data <br>
+> - Select the specific storename(s) that you want to use more than once <br>
+> - Below this bar, there is another bar named 'Number of times you want the above storename' <br>
+> - Write in the number of times you want to repeat the storename(s) <br>
+> - Here is an example scenario: let's say I have the storenames Dv1A, Dv2A, Dv3A. For this data, Dv1A represents the isosbestic control while Dv2A and Dv3A represent signal data from one brain area that has two different fluorescent indicators (ex dLight and RCaMP). Now, I want to treat Dv1A as my control channel for both Dv2A and Dv3A. Below is how I would save the storenames for this scenario:
 ```
 {"storenames": ["Dv1A", "Dv2A", 
                 "Dv3A", "Dv1A"], 
