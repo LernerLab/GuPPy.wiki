@@ -12,5 +12,5 @@ cd path_to_GuPPy_folder/GuPPy
 
 d. Launch GUI using the following command: <br>
 ```
-panel serve --show savingInputParameters.ipyn
+panel serve --show savingInputParameters.ipynb
 ```
