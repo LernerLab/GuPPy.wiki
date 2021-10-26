@@ -4,44 +4,7 @@
 
 ## [Step 1: Running GuPPy (after installation)](https://github.com/LernerLab/GuPPy/wiki/Step-1-:-Running-GuPPy-(after-installation)) <br>
 
-## Step 2 : Save Input Parameters using Input Parameters GUI
-
-a. In the individual analysis section of the GUI, navigate to data location (using down arrow) and select one or more folders to analyze <br>
-
-b. Select appropriate options and save to file by clicking on 'Save' button <br>
-
-c. After clicking 'Save', the file location will be displayed in the "Location to Input Parameters' box as shown below <br>
-
-* If you change any options throughout the analysis, click the 'Save' button again to update the Input Parameters <br>
-_Note: removeArtifacts should be set to 'False' initially_
-
-![alt-text](https://github.com/LernerLab/GuPPy/blob/main/GuPPy/images/Input_Parameters_Individual.png)
-
-d. In the above screenshot, two folders which have TDT files for two different recording sessions are selected. User can select multiple folders or single folder for doing the analysis <br>
-
-e. Input Parameters Options Explanation: <br>
-
-* _Combine Data?_ : Make this parameter **True** if user wants to combine the data, especially when there is two different data files for the same recording session
-
-* _Eliminate first few seconds_ : It is the parameter to cut out first x seconds from the data. Default is 1 second
-
-* _z_score and/or ΔF/F? (psth)_ : Parameter which decides what will be selected for PSTH computation. User can select z_score, ΔF/F or both. If user selects z_score, PSTH computation will be carried out using z_score trace
-
-* _z_score and/or ΔF/F? (transients)_ : Parameter which decides what will be selected for transients detection. User can select z_score, ΔF/F or both. If user selects z_score, transients will be detected in z_score trace
-
-* _z-score plot and/or ΔF/F plot?_ : Parameter which decides whether user wants to see the z-score and/or ΔF/F plot while carrying out the analysis
-
-* _Moving Window for transients detection (int)_ : Transients in the z-score and/or ΔF/F are detected using this moving window. Default is 15 seconds. Change it based on the requirement
-
-* _removeArtifacts?_ : Make this parameter **True** if there are artifacts and user wants to remove the artifacts. Initially, this parameter is always **False**
-
-* _Average Group?_ : Make this parameter **True** when user wants to do the average of multiple recording sessions
-
-* _z-score or ΔF/F? (for visualization)_ : Whether user wants to use z-score or ΔF/F for the visualization of the results in the Visualization GUI
-
-* _Visualize Average Results?_ : Make this parameter **True** when user wants to do the visualize the average analysis results 
-
-**[Step 2 Video Reference: Explaining Input Parameters GUI tutorial video](https://youtu.be/A3wfkG4n7J8)**
+## Step 2 : [Save Input Parameters using Input Parameters GUI](https://github.com/LernerLab/GuPPy/wiki/Step-2-:-Save-Input-Parameters-using-Input-Parameters-GUI)
 
 ## Step 3 : Save storenames using Storenames GUI <br>
 
