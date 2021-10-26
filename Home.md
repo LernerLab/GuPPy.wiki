@@ -25,10 +25,10 @@ a. In the individual analysis section of the GUI, navigate to data location (usi
 
 b. Select appropriate options and save to file by clicking on 'Save' button <br>
 
-c. When user saves the Input Parameters, the location of the input parameters file will reflect as shown in the screenshot below <br>
+c. After clicking 'Save', the file location will be displayed in the "Location to Input Parameters' box as shown below <br>
 
-* Whenever options are changed in the process, save to file by clicking on 'Save' button <br>
-    _Note: removeArtifacts should be set to 'False' initially_
+* If you change any options throughout the analysis, click the 'Save' button again to update the Input Parameters <br>
+_Note: removeArtifacts should be set to 'False' initially_
 
 ![alt-text](https://github.com/LernerLab/GuPPy/blob/main/GuPPy/images/Input_Parameters.png)
 
