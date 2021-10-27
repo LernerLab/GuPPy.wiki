@@ -1,7 +1,33 @@
 a. Please read all the instructions provided in different GUIs of GuPPy. If you think instructions provided in the GUIs are confusing please send us your feedbacks and we are always happy to take those feedbacks into consideration.
 
-b. What's happening in the analysis when user is not using isosbestic control channel (setting parameter Isosbestic Control Channel? = False) ?
+b. How does the filtering of different channels take place ?
+
+- GuPPy uses zero phase moving average linear digital filter to filter out the data.
+- Moving average filter requires a window to be set while using the filter. The default window GuPPy uses is 100 datapoints.
+- User will be required to change this parameter based on the sampling rate of their data.
+- For example, when sampling rate is almost 1000 datapoints/second, window of 100 datapoints seems ideal to use.
+
+c. What's happening in the analysis when user is not using isosbestic control channel (setting parameter Isosbestic Control Channel? = False) ?
 
 - GuPPy will figure out that there is no isosbestic control channel.
 - It will create isosbestic control channel by fitting an exponential function to signal channel and save that new information into the output folder.
-- All the other process like artifacts removal, computation of 
+- All the other process like artifacts removal and computation of ΔF/F will use this new control channel.
+
+d. How the artifacts removal process is carried out ?
+
+- As mentioned before, user is required to select chunks of data which does not have artifacts in the artifact removal process.
+- After those chunks are selected, computation of ΔF/F is carried out for each chunk separately and finally all the chunks are concatenated together.
+- z-score for the full ΔF/F trace is computed to get the final z-score of that trace.
+
+e. How does the z-score computation happens ?
+
+- GuPPy calculates z-score for the whole recording session.
+- GuPPy provides three different computation methods to compute the z-score
+- These computation methods are as described in the table below.
+
+|                  | pros | cons | formula |
+|------------------|------|------|---------|
+| standard z-score |      |      |         |
+| baseline z-score |      |      |         |
+| modified z-score |      |      |         |
+ 
