@@ -15,6 +15,7 @@ c. If user sees artifacts in the control and signal channel plot (as shown in th
 d. Go to Input Parameters GUI, set the **removeArtifacts?** to 'True', click **Save Input Parameters** and then click on the button **Extract timestamps and its correction** again <br>
 
 e. After Artifacts removal, control and signal plot will look as shown below. Please note that the plot is plotted by just concatenating all the selected chunks <br>
+
 ![alt-text](https://github.com/LernerLab/GuPPy/blob/main/GuPPy/images/control_signal_artifacts_removal.png)
 
 f. In artifacts removal, ΔF/F is calculated for all the chunks separately. All the chunks are concatenated together to get a final ΔF/F trace. Using this final ΔF/F trace, z-score is computed <br>
