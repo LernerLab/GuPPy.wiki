@@ -9,7 +9,19 @@ c. PSTH tab will look as shown below. In the PSTH tab, the user can visualize: <
 
 ![alt-text](https://github.com/LernerLab/GuPPy/blob/main/GuPPy/images/Visualization_PSTH.png)
 
-d. In the PSTH tab, user can change the y-label of the plots. The range of x-axis & y-axis and size of the plot can also be customized <br>
+d. Visualization GUI Options Explanation: <be>
+
+* _Event Selector_ : Choose an event from the pulldown menu to display
+
+* _X and Y_ : X is set to timestamps, but is converted to seconds on the graphs below. Y is set to show the mean trace, but individual traces can be selected from the pulldown menu to inspect them one-by-one. The 'All' option can be selected to show all the individual traces with the mean.
+
+* _X Limit and Y Limit_ : The user can change the range of the x-axis & y-axis as desired using the provided sliders
+
+* _Width Plot and Height Plot_ : The user can customize the size of the plot using these options
+
+* _Y Label_ : The plot by default simply labels the y-axis as 'y'. The user can change it here if desired. 
+
+* _Save options_: The user can decide to save the visualizations generated  as 'png', 'svg' or in both formats using this dropdown menu. <br>
 
 e. Heat Map tab will look as shown below. In the Heat Map tab, user can visualize heatmaps for all the events. User can change colormaps of heatmap and also change the size of the plot <br>
 
