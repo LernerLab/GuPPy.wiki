@@ -16,9 +16,13 @@ e. Input Parameters Options Explanation: <be>
 
 **Under Individual Analysis:**
 
-* _Combine Data?_ : Make this parameter **True** if you want to combine multiple files, for example when a recording was stopped and restarted mid-session
+* _Combine Data?_ : Make this parameter **True** if you want to combine multiple files, for example when a recording was stopped and restarted mid-session.
 
-* _Eliminate first few seconds_ : This parameter eliminates the first x seconds from the data. Default is 1 seconds
+* _Isosbestic Control Channel?_ : Make this parameter **True** if you want to use an isosbestic control channel in your analysis. Make this parameter **False** if you do not want to use or don't have a control channel.
+
+* _Eliminate first few seconds_ : This parameter eliminates the first x seconds from the data. Default is 1 second.
+
+* _Window for Moving Average filter_ : GuPPy filters your data using a zero-phase moving average linear digital filter. You can adjust the window over which the moving filter is calculated. The default is 100 data points, and we suggest leaving this setting at the default unless you have a identified a specific need to change it.
 
 * _z_score and/or ΔF/F? (PSTH)_ : This parameter determines whether z-score, ΔF/F, or both will be used to generate peri-stimulus time histograms (PSTHs)
 
@@ -26,15 +30,17 @@ e. Input Parameters Options Explanation: <be>
 
 * _z-score plot and/or ΔF/F plot?_ : This parameter which determines whether data will be plotted as z-score,  ΔF/F plot, or both during analysis
 
-* _Moving Window for transients detection (int)_ : Transients in the z-score and/or ΔF/F are detected using this moving window. Default is 15 seconds
+* _Moving Window for transients detection (int)_ : Transients in the z-score and/or ΔF/F are detected using this moving window. Default is 15 seconds. You may need to adjust this parameter for accurate peak detection depending on how frequent the transients in your data are.
 
 * _removeArtifacts?_ : Make this parameter **True** if there are artifacts you would like to remove. This parameter should initially be set as **False**
+
+* _Z-score Parameters_ : There are three given for calculating z-scores. The default is 'standard z-score' and we suggest leaving the default unless you have a specific reason to select another option. 
 
 * _PSTH Parameters_ : To plot peri-stimulus/event time histograms (PSTHs), set the window of time you would like to look at around each timestamp by entering the seconds before the timestamp to include (default is 10) and the seconds after (default is 20). The time interval parameter determines how far apart two timestamps must be to be counted (default is 2 seconds, so for example, if there are two timestamps that are only 1s apart in your data, only the first of these will be used in calculation of the PSTH if the time interval is set to 2).
 
 * _Baseline Parameters_ : If values are entered here, GuPPy will do a baseline correction for each trial to be included in the PSTH, using the specified time window as the baseline period. The default is to use the 5s before the timestamp (-5s to 0s). The baseline time window must be within the PSTH time window selected above.
 
-* _Peak and AUC Parameters_ : GuPPy can find peaks in the PSTH trace within 5 separate specified windows. For example, it is initially set to find the peak values from -5-0s, 0-3s, and 5-10s. GuPPy will also compute the area under the curve (AUC) for each of the specified windows entered here.
+* _Peak Parameters_ : GuPPy can find peaks in the PSTH trace within 5 separate specified windows. For example, it is initially set to find the peak values from -5-0s, 0-3s, and 5-10s. GuPPy will also compute the area under the curve (AUC) for each of the specified windows entered here.
 
 **Under Group Analysis:**
 
