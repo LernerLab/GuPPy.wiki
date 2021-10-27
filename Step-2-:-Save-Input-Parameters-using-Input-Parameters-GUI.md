@@ -48,7 +48,7 @@ e. Input Parameters Options Explanation: <be>
 
 **Under Visualization Parameters:**
 
-* _z-score or ΔF/F? (for visualization)_ : This parameter determines whether data will be plotted as z-score, ΔF/F, or both during visualization (in Visualization GUI)
+* _z-score or ΔF/F? (for visualization)_ : This parameter determines whether data will be plotted as z-score or ΔF/F during visualization (in Visualization GUI)
 
 * _Visualize Average Results?_ : Make this parameter **True** to visualize the average analysis results, if averaging multiple recordings during Group Analysis (Leave it as **False** until Step 8).
 
