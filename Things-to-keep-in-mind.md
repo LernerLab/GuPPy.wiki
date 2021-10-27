@@ -25,8 +25,8 @@ e. How does the z-score computation happens ?
 - GuPPy provides three different computation methods to compute the z-score
 - These computation methods are as described in the table below.
 
-|                  	| pros 	| cons 	| formula                                                                                                                                                                              	|
-|------------------	|------	|------	|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|
-| standard z-score 	|      	|      	| <img src="https://latex.codecogs.com/svg.latex?\dpi{300}&space;\bg_white&space;\fn_phv&space;\huge&space;\frac{x_{i}-\mu&space;}{\sigma}" title="\huge \frac{x_{i}-\mu }{\sigma}" /> 	|
-| baseline z-score 	|      	|      	|                                                                                                                                                                                      	|
-| modified z-score 	|      	|      	|                                                                                                                                                                                      	|
+|                  	| pros 	| cons 	| formula                                                                                                                                                                                                        	|
+|------------------	|------	|------	|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|
+| standard z-score 	|      	|      	| <img src="https://latex.codecogs.com/svg.latex?\dpi{300}&space;\bg_white&space;\fn_phv&space;\huge&space;{\color{Red}\frac{x_{i}-\mu&space;}{\sigma}}" title="\huge {\color{Red}\frac{x_{i}-\mu }{\sigma}}" /> 	|
+| baseline z-score 	|      	|      	|                                                                                                                                                                                                                	|
+| modified z-score 	|      	|      	|                                                                                                                                                                                                                	|
