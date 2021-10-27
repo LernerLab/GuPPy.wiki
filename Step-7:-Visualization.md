@@ -23,7 +23,7 @@ d. Visualization GUI PSTH Options Explanation: <be>
 
 * _Y Label_ : The plot by default simply labels the y-axis as 'y'. The user can change it here if desired. 
 
-* _Save options_: The user can decide to save the visualizations generated  as 'png', 'svg' or in both formats using this dropdown menu. Once you are ready to save, click the 'Save' button below. You can also use the save buttons located to the right of each plot. <br>
+* _Save options_ : The user can decide to save the visualizations generated  as 'png', 'svg' or in both formats using this dropdown menu. Once you are ready to save, click the 'Save' button below. You can also use the save buttons located to the right of each plot. <br>
 
 e. The Heat Map tab will look as shown below. In the Heat Map tab, the user can generate heatmaps showing all the events making up a PSTH in order of their occurrence, from top to bottom. <br>
 
@@ -34,11 +34,11 @@ f. Visualization GUI Heatmap Options Explanation: <be>
 * _Event Selector_ : Choose an event from the pulldown menu to display
 
 * _Color Map_ : Choose a color map to use for your visualization. It is important to choose a good colormap to accurately represent your data. For many applications, a perceptually uniform colormap is the best choice; i.e. a colormap in which equal steps in data are perceived as equal steps in the color space.
-- By default, GuPPy selects Plasma <be>
-- We recommend using one of these four colormaps : Plasma, Magma, Inferno or Viridis <br>
-- _Note : The user can do some digging about which colormap is most suitable by reading some documentation online. Here are few links which may help :_<br>
-[http://holoviews.org/user_guide/Colormaps.html](http://holoviews.org/user_guide/Colormaps.html)<br>
-[http://inversed.ru/Blog_2.htm](http://inversed.ru/Blog_2.htm)
+> - By default, GuPPy selects Plasma <be>
+> - We recommend using one of these four colormaps : Plasma, Magma, Inferno or Viridis <br>
+> - _Note : The user can do some digging about which colormap is most suitable by reading some documentation online. Here are few links which may help :_<br>
+> [http://holoviews.org/user_guide/Colormaps.html](http://holoviews.org/user_guide/Colormaps.html)<br>
+> [http://inversed.ru/Blog_2.htm](http://inversed.ru/Blog_2.htm)
 
 * _Save Options_ : The user can decide to save the heatmap visualization as 'png', 'svg' or in both formats using this dropdown menu. Once you are ready to save, click the 'Save' button to the right.
 
