@@ -3,8 +3,8 @@ a. In the Input Parameters GUI, click on the button **Extract timestamps and its
 b. In this step, GuPPy will eliminate the first few seconds of data (set by user in the Input Parameters GUI) and will do the timestamps correction for the eliminated data <br> 
 
 c. If user sees artifacts in the control and signal channel plot (as shown in the screenshot below):
-- Select chunks of the data which do not have artifacts (ie, chunks to KEEP) by moving the cursor on the plot to the start of the chunk and hitting the space bar the keyboard
-- Then move the cursor on the plot to the end of the chunk and again hit the space bar on the keyboard 
+- Select chunks of the data which do not have artifacts (ie, chunks to KEEP) by moving the cursor on the plot to the start of the chunk and hitting the 'space-bar' on the keyboard
+- Then move the cursor on the plot to the end of the chunk and again hit the 'space-bar' on the keyboard 
 - If you make a mistake and want to delete a particular coordinate, press the 'd' key on the keyboard. After chunk selection, close the window
 - Closing the window will save the coordinates of all the chunks in a file <br>
 
