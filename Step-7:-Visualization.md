@@ -17,13 +17,13 @@ d. Visualization GUI Options Explanation: <be>
 
 * _X and Y_ : X is set to timestamps, but is converted to seconds on the graphs below. Y is set to show the mean trace, but individual traces can be selected from the pulldown menu to inspect them one-by-one. The 'All' option can be selected to show all the individual traces with the mean.
 
-* _X Limit and Y Limit_ : The user can change the range of the x-axis & y-axis as desired using the provided sliders
+* _X Limit and Y Limit_ : The user can change the range of the x-axis & y-axis as desired using the provided sliders. Note that you can also use the box zoom and wheel zoom options available on the right of the plots. Using these options will not change the appearance of the sliders. However, if you adjust the sliders again, the plot will update based on the sliders.
 
-* _Width Plot and Height Plot_ : The user can customize the size of the plot using these options
+* _Width Plot and Height Plot_ : The user can customize the size of the plot using these options. 
 
 * _Y Label_ : The plot by default simply labels the y-axis as 'y'. The user can change it here if desired. 
 
-* _Save options_: The user can decide to save the visualizations generated  as 'png', 'svg' or in both formats using this dropdown menu. <br>
+* _Save options_: The user can decide to save the visualizations generated  as 'png', 'svg' or in both formats using this dropdown menu. Once you are ready to save, click the 'Save' button below. You can also use the save buttons located to the right of each plot. <br>
 
 e. Heat Map tab will look as shown below. In the Heat Map tab, user can visualize heatmaps for all the events. User can change colormaps of heatmap and also change the size of the plot <br>
 
