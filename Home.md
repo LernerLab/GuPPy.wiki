@@ -18,4 +18,4 @@
 
 [Step 8 : Group Analysis](https://github.com/LernerLab/GuPPy/wiki/Step-8:-Group-Analysis)
 
-[Things to keep in mind]()
+[Things to keep in mind](https://github.com/LernerLab/GuPPy/wiki/Things-to-keep-in-mind)
