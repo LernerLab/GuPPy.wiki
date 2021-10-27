@@ -43,3 +43,5 @@ f. Visualization GUI Heatmap Options Explanation: <be>
 * _Save Options_ : The user can decide to save the heatmap visualization as 'png', 'svg' or in both formats using this dropdown menu. Once you are ready to save, click the 'Save' button to the right.
 
 * _Width Heatmap and Height Heatmap_ : Use these pulldown menus to change the size of the heatmap.
+
+f. All plots saved from the Visualization GUI will be saved into a 'saved_plots' folder within the output folder generated during earlier steps.
