@@ -36,7 +36,7 @@ f. Visualization GUI Heatmap Options Explanation: <be>
 * _Color Map_ : Choose a color map to use for your visualization. It is important to choose a good colormap to accurately represent your data. For many applications, a perceptually uniform colormap is the best choice; i.e. a colormap in which equal steps in data are perceived as equal steps in the color space.
 > - By default, GuPPy selects Plasma <be>
 > - We recommend using one of these four colormaps : Plasma, Magma, Inferno or Viridis <br>
-> - _Note : The user can do some digging about which colormap is most suitable by reading some documentation online. Here are few links which may help :_<br>
+> - You can do some digging about which colormap is most suitable by reading some documentation online. Here are few links which may help : <br>
 > [http://holoviews.org/user_guide/Colormaps.html](http://holoviews.org/user_guide/Colormaps.html)<br>
 > [http://inversed.ru/Blog_2.htm](http://inversed.ru/Blog_2.htm)
 
