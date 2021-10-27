@@ -14,3 +14,5 @@ b. After execution of this step, PSTH will be computed for each event.
 
 - Transients detection plot will pop up after the completion of this step (as shown in the screenshot below). <br>
 
+![alt-text](https://github.com/LernerLab/GuPPy/blob/main/GuPPy/images/transients_detection.png)
+
