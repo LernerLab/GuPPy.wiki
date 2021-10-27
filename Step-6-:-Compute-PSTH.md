@@ -10,4 +10,4 @@ b. After execution of this step, PSTH will be computed for each event.
 
 - Area under curve is likewise found between the peak parameters set by the user in the Input Parameters GUI. It is computed using the trapezoidal method, beginning from the user-defined start time and continuing until the user-defined end time.
 
-- All the outputs in this step are saved in the outputs folder (generated in Step 4 inside the folder of data you are analyzing) in either 'csv' or 'h5' format, which makes it easy for the user to access it in other programming languages (such as Matlab) if desired.
+- All the outputs in this step are saved in the outputs folder (generated in Step 4 inside the folder of data you are analyzing) in either 'csv' or 'h5' format, which makes it easy for the user to access it in other programming languages (such as MATLAB) if desired.
