@@ -25,13 +25,8 @@ e. How does the z-score computation happens ?
 - GuPPy provides three different computation methods to compute the z-score
 - These computation methods are as described in the table below.
 
-```latex
-\begin{table}[]
-\begin{tabular}{|l|l|l|l|}
-\hline
-                 & pros & cons & formula \\ \hline
-standard z-score &      &      & \#      \\ \hline
-baseline z-score &      &      &         \\ \hline
-modified z-score &      &      &         \\ \hline
-\end{tabular}
-\end{table}
+|                  	| pros 	| cons 	| formula                                                                                                                                          	|
+|------------------	|------	|------	|--------------------------------------------------------------------------------------------------------------------------------------------------	|
+| standard z-score 	|      	|      	| <img src="https://latex.codecogs.com/svg.latex?\Large&space;x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}" title="\Large x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}" /> 	|
+| baseline z-score 	|      	|      	|                                                                                                                                                  	|
+| modified z-score 	|      	|      	|                                                                                                                                                  	|
