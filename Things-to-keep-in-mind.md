@@ -25,8 +25,8 @@ e. How does the z-score computation happens ?
 - GuPPy provides three different computation methods to compute the z-score
 - These computation methods are as described in the table below.
 
-|                  	| pros 	| cons 	| formula                                                                                                                                          	|
-|------------------	|------	|------	|--------------------------------------------------------------------------------------------------------------------------------------------------	|
-| standard z-score 	|      	|      	| <img src="https://latex.codecogs.com/svg.latex?\Large&space;x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}" title="\Large x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}" /> 	|
-| baseline z-score 	|      	|      	|                                                                                                                                                  	|
-| modified z-score 	|      	|      	|                                                                                                                                                  	|
+|                  	| pros 	| cons 	| formula                                                                                                                                                                     	|
+|------------------	|------	|------	|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|
+| standard z-score 	|      	|      	| <a href="https://www.codecogs.com/eqnedit.php?latex=\bg_white&space;\frac{x_{i}-\mu&space;}{\sigma&space;}" target="_blank"><img src="https://latex.codecogs.com/gif.latex? 	|
+| baseline z-score 	|      	|      	|                                                                                                                                                                             	|
+| modified z-score 	|      	|      	|                                                                                                                                                                             	|
