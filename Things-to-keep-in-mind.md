@@ -25,8 +25,12 @@ e. How does the z-score computation happens ?
 - GuPPy provides three different computation methods to compute the z-score
 - These computation methods are as described in the table below.
 
-|                  	| pros 	| cons 	| formula                    	|
-|------------------	|------	|------	|----------------------------	|
-| standard z-score 	|      	|      	| \frac{x_{i}-\mu }{\sigma } 	|
-| baseline z-score 	|      	|      	|                            	|
-| modified z-score 	|      	|      	|                            	|
+\begin{table}[]
+\begin{tabular}{|l|l|l|l|}
+\hline
+                 & pros & cons & formula \\ \hline
+standard z-score &      &      & \#      \\ \hline
+baseline z-score &      &      &         \\ \hline
+modified z-score &      &      &         \\ \hline
+\end{tabular}
+\end{table}
