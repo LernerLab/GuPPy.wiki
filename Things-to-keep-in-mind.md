@@ -25,6 +25,7 @@ e. How does the z-score computation happens ?
 - GuPPy provides three different computation methods to compute the z-score
 - These computation methods are as described in the table below.
 
+```latex
 \begin{table}[]
 \begin{tabular}{|l|l|l|l|}
 \hline
