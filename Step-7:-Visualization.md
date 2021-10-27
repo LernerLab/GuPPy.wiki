@@ -11,7 +11,7 @@ To view multiple events in the bottom plot, move available events to the right u
 
 ![alt-text](https://github.com/LernerLab/GuPPy/blob/main/GuPPy/images/Visualization_PSTH.png)
 
-d. Visualization GUI Options Explanation: <be>
+d. Visualization GUI PSTH Options Explanation: <be>
 
 * _Event Selector_ : Choose an event from the pulldown menu to display
 
@@ -25,11 +25,15 @@ d. Visualization GUI Options Explanation: <be>
 
 * _Save options_: The user can decide to save the visualizations generated  as 'png', 'svg' or in both formats using this dropdown menu. Once you are ready to save, click the 'Save' button below. You can also use the save buttons located to the right of each plot. <br>
 
-e. Heat Map tab will look as shown below. In the Heat Map tab, user can visualize heatmaps for all the events. User can change colormaps of heatmap and also change the size of the plot <br>
+e. The Heat Map tab will look as shown below. In the Heat Map tab, the user can generate heatmaps showing all the events making up a PSTH in order of their occurrence, from top to bottom. <br>
 
 ![alt-text](https://github.com/LernerLab/GuPPy/blob/main/GuPPy/images/Visualization_Heatmap.png)
 
-f. For better and accurate viewing of your heat-maps, we recommend to use either of these four colormaps : Plasma, Magma, Inferno or Viridis <br>
+f. Visualization GUI Heatmap Options Explanation: <be>
+
+* _Event Selector_ : Choose an event from the pulldown menu to display
+
+* _Color Map_ : Choose a color map to use for your visualization. For better and accurate viewing of your heat-maps, we recommend to use either of these four colormaps : Plasma, Magma, Inferno or Viridis <br>
 - By default, GuPPy selects Plasma for the heat-maps.<br>
 - _Note : User can do some digging about which colormap is more suitable by reading some documentation online. Here are few links which may help :_<br>
 [http://holoviews.org/user_guide/Colormaps.html](http://holoviews.org/user_guide/Colormaps.html)<br>
