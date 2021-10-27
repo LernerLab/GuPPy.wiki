@@ -22,7 +22,7 @@ e. Input Parameters Options Explanation: <be>
 
 * _Eliminate first few seconds_ : This parameter eliminates the first x seconds from the data. Default is 1 second.
 
-* _Window for Moving Average filter_ : GuPPy filters your data using a zero-phase moving average linear digital filter. You can adjust the window over which the moving filter is calculated. The default is 100 data points, and we suggest leaving this setting at the default unless you have a identified a specific need to change it.
+* _Window for Moving Average filter (int)_ : GuPPy filters your data using a zero-phase moving average linear digital filter. You can adjust the window over which the moving filter is calculated. The default is 100 data points, and we suggest leaving this setting at the default unless you have a identified a specific need to change it.
 
 * _z_score and/or ΔF/F? (PSTH)_ : This parameter determines whether z-score, ΔF/F, or both will be used to generate peri-stimulus time histograms (PSTHs)
 
