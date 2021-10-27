@@ -17,3 +17,5 @@
 [Step 7 : Visualization](https://github.com/LernerLab/GuPPy/wiki/Step-7:-Visualization) <br>
 
 [Step 8 : Group Analysis](https://github.com/LernerLab/GuPPy/wiki/Step-8:-Group-Analysis)
+
+[Things to keep in mind]()
