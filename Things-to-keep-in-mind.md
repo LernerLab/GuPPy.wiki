@@ -1,4 +1,4 @@
-a. Please read all the instructions provided in different GUIs of GuPPy.
+a. Please read all the instructions provided in different GUIs of GuPPy. If you think instructions provided in the GUIs are confusing please send us your feedbacks and we are always happy to take those feedbacks into consideration.
 
 b. What's happening in the analysis when user is not using isosbestic control channel (setting parameter Isosbestic Control Channel? = False) ?
 
