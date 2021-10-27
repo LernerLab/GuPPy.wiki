@@ -10,7 +10,7 @@ _**Steps 1-8 have to be completed for each individual folder/session before comp
 
 3. In the Input Parameters GUI, Press 'Save to file' to save the group input parameters <br>
 
-4. Once saved, press the 'PSTH Computation' button on the Input Parameters GUI <br> 
+4. Once saved, press the 'PSTH Computation' button on the left (Step5) in the Input Parameters GUI <br> 
 
 5. To visualize the results of the Group Analysis, at the bottom of the Input Paramters GUI, set the parameter **Visualize Average Results?** to **True**, save it and then click on 'Open Visualization GUI' <br>
 
