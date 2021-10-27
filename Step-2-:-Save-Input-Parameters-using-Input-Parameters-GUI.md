@@ -34,7 +34,7 @@ e. Input Parameters Options Explanation: <be>
 
 * _Baseline Parameters_ : If values are entered here, GuPPy will do a baseline correction for each trial to be included in the PSTH, using the specified time window as the baseline period. The default is to use the 5s before the timestamp (-5s to 0s). The baseline time window must be within the PSTH time window selected above.
 
-* _Peak and AUC Parameters_ : GuPPy can find peaks in the PSTH trace within 5 separate specified windows. For example, it is initially set to find the peak value from -5-0s, 0-3s, and 5-10s. GuPPy will also compute the area under the curve (AUC) for each of the specified windows entered here.
+* _Peak and AUC Parameters_ : GuPPy can find peaks in the PSTH trace within 5 separate specified windows. For example, it is initially set to find the peak values from -5-0s, 0-3s, and 5-10s. GuPPy will also compute the area under the curve (AUC) for each of the specified windows entered here.
 
 **Under Group Analysis:**
 
