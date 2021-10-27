@@ -1,8 +1,8 @@
 a. After the analysis is done, click on the button **Open Visualization GUI** <br>
 
-b. Visualization GUI window will pop up. In the Visualization GUI window, there are two tabs PSTH and Heat Map <br>
+b. The Visualization GUI window will open in a new tab. In the Visualization GUI window, there are two tabs at the top left: PSTH and Heat Map <br>
 
-c. PSTH tab will look as shown below. In the PSTH tab, user can visualize: <br>
+c. PSTH tab will look as shown below. In the PSTH tab, the user can visualize: <br>
 * PSTH mean trace plot 
 * All the PSTH traces with mean
 * Combined plots for multiple events  <br>
