@@ -27,6 +27,6 @@ e. How does the z-score computation happens ?
 
 |                  	| pros 	| cons 	| formula                                                                                                                                      	|
 |------------------	|------	|------	|----------------------------------------------------------------------------------------------------------------------------------------------	|
-| standard z-score 	|      	|      	| <img src="https://latex.codecogs.com/svg.latex?\bg_white&space;\frac{x_{i}-\mu&space;}{\sigma&space;}" title="\frac{x_{i}-\mu }{\sigma }" /> 	|
+| standard z-score 	|      	|      	| <img src="https://latex.codecogs.com/png.latex?\bg_white&space;\frac{x_{i}-\mu&space;}{\sigma&space;}" title="\frac{x_{i}-\mu }{\sigma }" /> 	|
 | baseline z-score 	|      	|      	|                                                                                                                                              	|
 | modified z-score 	|      	|      	|                                                                                                                                              	|
