@@ -1,6 +1,6 @@
 a. In the individual analysis section of the GUI, navigate to the folder where your data is stored. The bar at the top indicates the current folder and any folders or files within that folder are displayed in the File Browser below. To navigate to a subfolder, click on the one you want to highlight it and then press the down arrow button to the right of the bar indicating the current folder. Once you are in the folder with your data, you can select a folder of data to analyze by moving it to the Selected Files column using the '>>' button. You can select one or more folders of data to analyze. To remove a folder from the selected files list, use the '<<' button. <br>
 
-### # **Note :**
+### **Note :**
 * The folder you select should have either TDT files, csv files or Neurophotometrics data files
 
 
