@@ -1,6 +1,6 @@
 a. Please read all the instructions provided in different GUIs of GuPPy. If you think instructions provided in the GUIs are confusing please send us your feedbacks and we are always happy to take those feedbacks into consideration.
 
-b. Please follow the naming convention instructions provided in the Storenames GUI. It is very important to follow it otherwise GuPPy will throw error. GuPPy can take multiple channels for analysis so it is very important to follow the naming convention.
+b. Please follow the naming convention instructions provided in the Storenames GUI. It is very important to follow it otherwise GuPPy will throw an error. GuPPy can take multiple channels for analysis so it is very important to follow the naming convention.
 
 c. How does the filtering of different channels take place ?
 
