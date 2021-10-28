@@ -1,5 +1,9 @@
 a. In the individual analysis section of the GUI, navigate to the folder where your data is stored. The bar at the top indicates the current folder and any folders or files within that folder are displayed in the File Browser below. To navigate to a subfolder, click on the one you want to highlight it and then press the down arrow button to the right of the bar indicating the current folder. Once you are in the folder with your data, you can select a folder of data to analyze by moving it to the Selected Files column using the '>>' button. You can select one or more folders of data to analyze. To remove a folder from the selected files list, use the '<<' button. <br>
 
+**Note :**
+* The folder you select should have either TDT files, csv files or Neurophotometrics data files
+
+
 b. After identifying folders of data to analyze, there are a number of input paraments to specify based on what you would like to do. See below ('e') for an explanation of the different parameters you can set. Once you have selected your preferred options, save your Input Parameters file by clicking on the blue 'Save to file' button at the left hand side of the window. <br>
 
 c. After clicking 'Save to file', the file location will be displayed in the 'Location to Input Parameters' box underneath the 'Save to file' button as shown in the screenshot below <br>
