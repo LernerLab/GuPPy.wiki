@@ -36,8 +36,9 @@ rm .storesList.csv
 f. Select whether you are creating a new storeslist file or need to overwrite a previous file (for re-analysis).
 
 g. Save by clicking 'Save' at the bottom of the window. After clicking save, the GUI window will look like the screenshot below, populating the 'Location to Stores List file' field. <br>
-![alt-text](https://github.com/LernerLab/GuPPy/blob/main/GuPPy/images/Storenames_GUI.png)
 
+![alt-text](https://github.com/LernerLab/GuPPy/blob/main/GuPPy/images/Storenames_GUI.png)
+<br>
 i. Close the **Open Storenames GUI** window, returning to the window where you entered input parameters. <br>
 
 
