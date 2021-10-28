@@ -16,7 +16,7 @@ e. Follow the example provided in the instructions on the left to enter more int
 ```
 rm .storesList.csv
 ```
-
+- Close the storenames pop-up when you are done with it.
 
 > _Note: There may be instances where you want to use a specific storename more than once. If that is the case:_
 > - At the top, there is a bar named 'Select Storenames which you want more than once'. When you click that bar, a drop down menu will appear with all of the storenames from your collected data <br>
