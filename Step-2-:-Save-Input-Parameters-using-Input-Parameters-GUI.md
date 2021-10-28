@@ -2,6 +2,7 @@ a. In the individual analysis section of the GUI, navigate to the folder where y
 
 ### **Note :**
 * The folder you select should have either TDT files, csv files or Neurophotometrics data files
+* If you are using 'csv' files, specific structure of the file needs to be followed. Please look at the [Sample data](https://northwestern.box.com/s/pmzpqey540gkftka669frax84ofk5f4h) to see the structure of these files. Make sure the column names of the csv files is as mentioned in the [Sample data](https://northwestern.box.com/s/pmzpqey540gkftka669frax84ofk5f4h) and it should be in lower-cases
 
 
 b. After identifying folders of data to analyze, there are a number of input paraments to specify based on what you would like to do. See below ('e') for an explanation of the different parameters you can set. Once you have selected your preferred options, save your Input Parameters file by clicking on the blue 'Save to file' button at the left hand side of the window. <br>
