@@ -2,7 +2,7 @@ a. In the individual analysis section of the GUI, navigate to the folder where y
 
 **Note :**
 * The folder you select should have either TDT files, csv files or Neurophotometrics data files
-* If you are using 'csv' files, specific structure of the file needs to be followed. Please look at the [Sample data](https://northwestern.box.com/s/pmzpqey540gkftka669frax84ofk5f4h) to see the structure of these files. Make sure the column names of the csv files is as mentioned in the [Sample data](https://northwestern.box.com/s/pmzpqey540gkftka669frax84ofk5f4h) and it should be in lower-cases
+* If you are using csv files, there is a specific file structure you need to create. Please look at the [Sample data](https://northwestern.box.com/s/pmzpqey540gkftka669frax84ofk5f4h) to see the structure of these files. Make sure the column names of the csv files are as shown in the [Sample data](https://northwestern.box.com/s/pmzpqey540gkftka669frax84ofk5f4h), in lowercase. For each recording, you should have one csv file with your fiber photometry signal, one with your isosbestic control signal (if you're using it), and one or more with a list of behavioral timestamps for making PSTHs.
 
 
 b. After identifying folders of data to analyze, there are a number of input paraments to specify based on what you would like to do. See below ('e') for an explanation of the different parameters you can set. Once you have selected your preferred options, save your Input Parameters file by clicking on the blue 'Save to file' button at the left hand side of the window. <br>
@@ -39,7 +39,7 @@ e. Input Parameters Options Explanation: <be>
 
 * _removeArtifacts?_ : Make this parameter **True** if there are artifacts you would like to remove. This parameter should initially be set as **False**
 
-* _Z-score Parameters_ : There are three given computation method for calculating z-scores. The default is 'standard z-score' and we suggest leaving the default unless you have a specific reason to select another option. 
+* _Z-score Parameters_ : GuPPy offers three different computational methods for calculating z-scores. The default is 'standard z-score' and we suggest leaving the default unless you have a specific reason to select another option ('baseline z-score' or 'modified z-score'). For a description of the options to help you decide, please see the ['Things to keep in mind'](https://github.com/LernerLab/GuPPy/wiki/Things-to-keep-in-mind) page of this Wiki.
 
 * _PSTH Parameters_ : To plot peri-stimulus/event time histograms (PSTHs), set the window of time you would like to look at around each timestamp by entering the seconds before the timestamp to include (default is 10) and the seconds after (default is 20). The time interval parameter determines how far apart two timestamps must be to be counted (default is 2 seconds, so for example, if there are two timestamps that are only 1s apart in your data, only the first of these will be used in calculation of the PSTH if the time interval is set to 2). The time to bin PSTH trials parameter will bin the PSTH trials in that time window (default is 0 mins, in this case nothing will happen but if the parameter is changed to 10 mins, it will take trials in 10 mins window and average them which can be visualized in the Visualization step)
 
