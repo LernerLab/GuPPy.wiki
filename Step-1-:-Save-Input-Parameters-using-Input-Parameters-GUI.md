@@ -27,12 +27,11 @@ e. Input Parameters Options Explanation: <br>
 
 * _Eliminate first few seconds_ : This parameter eliminates the first x seconds from the data. Default is 1 second.
 
-* _Window for Moving Average filter (int)_ : GuPPy filters your data using a zero-phase moving average linear digital filter. You can adjust the window over which the moving filter is calculated. The default is 100 data points, and we suggest leaving this setting at the default unless you have a identified a specific need to change it.<br>
+* _Window for Moving Average filter (int)_ : GuPPy filters your data using a zero-phase moving average linear digital filter. You can adjust the window over which the moving filter is calculated. The default is 100 data points, which is usually appropriate for data recorded using a high sampling rate (~1000 Hz) like the data recorded by a TDT system.<br>
 
 > **Note :**
-> * If the sampling rate is low, user needs to change this window.<br>
-> * For example, when the sampling rate is ~1000 datapoints/second, a window of 100 datapoints seems ideal to use.<br>
-> * Neurophotometrics data is typically sampled at 20 datapoints/ seconds. In that case, user can use a window of maybe 5 or 10          datapoints
+> * If the sampling rate is low, the user needs to change this window.<br>
+> * Neurophotometrics data is typically sampled at ~20 Hz. In that case, we suggest using a window of 5-10 datapoints
 
 * _z_score and/or ΔF/F? (PSTH)_ : This parameter determines whether z-score, ΔF/F, or both will be used to generate peri-stimulus time histograms (PSTHs)
 
