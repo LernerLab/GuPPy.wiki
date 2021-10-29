@@ -17,7 +17,7 @@ _Note: removeArtifacts should be set to 'False' initially until you determine if
 d. As shown in the screenshot, multiple recording sessions can be analyzed simultaneously if desired <br>
 _Note: selecting too many files at once may slow down processing speed_
 
-e. Input Parameters Options Explanation: <be>
+e. Input Parameters Options Explanation: <br>
 
 **Under Individual Analysis:**
 
@@ -27,8 +27,9 @@ e. Input Parameters Options Explanation: <be>
 
 * _Eliminate first few seconds_ : This parameter eliminates the first x seconds from the data. Default is 1 second.
 
-* _Window for Moving Average filter (int)_ : GuPPy filters your data using a zero-phase moving average linear digital filter. You can adjust the window over which the moving filter is calculated. The default is 100 data points, and we suggest leaving this setting at the default unless you have a identified a specific need to change it.
- **Note :**
+* _Window for Moving Average filter (int)_ : GuPPy filters your data using a zero-phase moving average linear digital filter. You can adjust the window over which the moving filter is calculated. The default is 100 data points, and we suggest leaving this setting at the default unless you have a identified a specific need to change it.<br>
+  
+**Note :**
 * If the sampling rate is low, user needs to change this window.
 * For example, when the sampling rate is ~1000 datapoints/second, a window of 100 datapoints seems ideal to use.
 
