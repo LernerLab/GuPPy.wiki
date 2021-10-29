@@ -30,8 +30,8 @@ e. Input Parameters Options Explanation: <br>
 * _Window for Moving Average filter (int)_ : GuPPy filters your data using a zero-phase moving average linear digital filter. You can adjust the window over which the moving filter is calculated. The default is 100 data points, and we suggest leaving this setting at the default unless you have a identified a specific need to change it.<br>
 
    **Note :**<br>
-       * If the sampling rate is low, user needs to change this window.<br>
-       * For example, when the sampling rate is ~1000 datapoints/second, a window of 100 datapoints seems ideal to use.<br>
+* If the sampling rate is low, user needs to change this window.<br>
+* For example, when the sampling rate is ~1000 datapoints/second, a window of 100 datapoints seems ideal to use.<br>
 
 * _z_score and/or ΔF/F? (PSTH)_ : This parameter determines whether z-score, ΔF/F, or both will be used to generate peri-stimulus time histograms (PSTHs)
 
