@@ -8,6 +8,7 @@ c. How does the filtering of different channels take place?
 - The moving average filter requires a window to be set while using the filter. The default window GuPPy uses is 100 datapoints.
 - You may want to change this parameter based on the sampling rate of your data.
 - For example, when the sampling rate is ~1000 datapoints/second, a window of 100 datapoints seems ideal to use.
+- For data recorded at lower sampling rates like 20Hz (common for Neurophotometrics data), a window of 5 or 10 is more appropriate.
 
 d. What happens in the analysis when the user is not using an isosbestic control channel (setting parameter Isosbestic Control Channel? = False)?
 
