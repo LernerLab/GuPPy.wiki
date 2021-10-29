@@ -1,31 +1,32 @@
-a. Please read all the instructions provided in different GUIs of GuPPy. If you think instructions provided in the GUIs are confusing please send us your feedbacks and we are always happy to take those feedbacks into consideration.
+a. Please read all the instructions provided in with the GuPPy GUIs and in this Wiki. If you think the instructions are confusing, please send us your feedback! We are always happy to take your feedback into consideration to help us improve the accessibility of our tool.
 
-b. Please follow the naming convention instructions provided in the Storenames GUI. It is very important to follow it otherwise GuPPy will throw an error. GuPPy can take multiple channels for analysis so it is very important to follow the naming convention.
+b. Please follow the naming convention instructions provided in the Storenames GUI. It is very important to follow these instructions, otherwise, GuPPy will throw an error. GuPPy can take multiple channels for analysis so it is very important to follow the naming convention.
 
-c. How does the filtering of different channels take place ?
+c. How does the filtering of different channels take place?
 
-- GuPPy uses zero phase moving average linear digital filter to filter out the data.
-- Moving average filter requires a window to be set while using the filter. The default window GuPPy uses is 100 datapoints.
-- User will be required to change this parameter based on the sampling rate of their data.
-- For example, when sampling rate is almost 1000 datapoints/second, window of 100 datapoints seems ideal to use.
+- GuPPy uses a zero phase moving average linear digital filter to filter out the data.
+- The moving average filter requires a window to be set while using the filter. The default window GuPPy uses is 100 datapoints.
+- You may want to change this parameter based on the sampling rate of your data.
+- For example, when the sampling rate is ~1000 datapoints/second, a window of 100 datapoints seems ideal to use.
 
-d. What's happening in the analysis when user is not using isosbestic control channel (setting parameter Isosbestic Control Channel? = False) ?
+d. What happens in the analysis when the user is not using an isosbestic control channel (setting parameter Isosbestic Control Channel? = False)?
 
-- GuPPy will figure out that there is no isosbestic control channel.
-- It will create isosbestic control channel by fitting an exponential function to signal channel and save that new information into the output folder.
-- All the other process like artifacts removal and computation of ΔF/F will use this new control channel.
+- GuPPy will recognize that there is no isosbestic control channel.
+- It will create a control channel by fitting an exponential function to smoothed version of the signal channel and save that new information into the output folder.
+- All the other processes like artifacts removal and computation of ΔF/F will use this estimated control channel.
 
-e. How the artifacts removal process is carried out ?
+e. How the artifacts removal process is carried out?
 
-- As mentioned before, user is required to select chunks of data which does not have artifacts in the artifact removal process.
-- After those chunks are selected, computation of ΔF/F is carried out for each chunk separately and finally all the chunks are concatenated together.
+- The user is required to select chunks of data that do not have artifacts in the artifact removal process.
+- After those chunks are selected, computation of ΔF/F is carried out for each chunk separately, and finally, all the chunks are concatenated together.
 - z-score for the full ΔF/F trace is computed to get the final z-score of that trace.
+- GuPPy automatically keeps behavior timestamps properly aligned to the data when removing chunks.
 
-f. How does the z-score computation happens ?
+f. How does the z-score computation work? What are my options for computing the z-score?
 
-- GuPPy calculates z-score for the whole recording session.
-- GuPPy provides three different computation methods to compute the z-score
-- These computation methods are as described in the table below.
+- GuPPy calculates the z-score for the whole recording session.
+- GuPPy provides three different computational methods to compute the z-score.
+- These computational methods are as described in the table below.
 
 |                  	| Pros                                                                                                             	| Cons                                                                                                                   	| Formula                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          	|
 |------------------	|------------------------------------------------------------------------------------------------------------------	|------------------------------------------------------------------------------------------------------------------------	|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|
