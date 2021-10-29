@@ -29,7 +29,7 @@ e. Input Parameters Options Explanation: <be>
 
 * _Window for Moving Average filter (int)_ : GuPPy filters your data using a zero-phase moving average linear digital filter. You can adjust the window over which the moving filter is calculated. The default is 100 data points, and we suggest leaving this setting at the default unless you have a identified a specific need to change it.
 
-_Note : _ 
+**Note :**
 1. If the sampling rate is low, user needs to change this window.
 2. For example, when the sampling rate is ~1000 datapoints/second, a window of 100 datapoints seems ideal to use.
 
