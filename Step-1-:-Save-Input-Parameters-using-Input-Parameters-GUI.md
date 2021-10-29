@@ -54,12 +54,12 @@ e. Input Parameters Options Explanation: <br>
 
 **Under Group Analysis:**
 
-* _Average Group?_ : Make this parameter **True** to find the average of multiple recording sessions. This parameter should be set to **False** until all your individual recording sessions have been analyzed. Come back to set it to True in Step 8: Group Analysis.
+* _Average Group?_ : Make this parameter **True** to find the average of multiple recording sessions. This parameter should be set to **False** until all your individual recording sessions have been analyzed. Come back to set it to True in Step 7: Group Analysis.
 
 **Under Visualization Parameters:**
 
 * _z-score or ΔF/F? (for visualization)_ : This parameter determines whether data will be plotted as z-score or ΔF/F during visualization (in Visualization GUI)
 
-* _Visualize Average Results?_ : Make this parameter **True** to visualize the average analysis results, if averaging multiple recordings during Group Analysis (Leave it as **False** until Step 8).
+* _Visualize Average Results?_ : Make this parameter **True** to visualize the average analysis results, if averaging multiple recordings during Group Analysis (Leave it as **False** until Step 7).
 
 **[Step 2 Video Reference: Explaining Input Parameters GUI tutorial video](https://youtu.be/A3wfkG4n7J8)**
