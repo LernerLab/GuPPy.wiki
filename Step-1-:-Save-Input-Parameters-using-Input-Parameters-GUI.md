@@ -62,4 +62,4 @@ e. Input Parameters Options Explanation: <br>
 
 * _Visualize Average Results?_ : Make this parameter **True** to visualize the average analysis results, if averaging multiple recordings during Group Analysis (Leave it as **False** until Step 7).
 
-**[Step 2 Video Reference: Explaining Input Parameters GUI tutorial video](https://youtu.be/A3wfkG4n7J8)**
+**[Step 1 Video Reference: Explaining Input Parameters GUI tutorial video](https://youtu.be/A3wfkG4n7J8)**
