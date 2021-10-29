@@ -2,8 +2,10 @@ a. In the Input Parameters GUI, click on the button **Extract timestamps and its
 
 b. In this step, GuPPy will eliminate the first few seconds of data (set by user in the Input Parameters GUI) and will do the timestamps correction for the eliminated data <br> 
 
-c. GuPPy will display the signals that have been extracted for the user to inspect. <br>
-_If everything looks good, you can proceed to the next step (Step 6)._ <br>
+c. GuPPy will display the signals that have been extracted for the user to inspect. <be>
+
+_If everything looks good, you can proceed to the next step (Step 6)._ <be>
+
 If you see artifacts in the control and signal channel plot (as shown in the screenshot below), you can use GuPPy's artifact correction feature to select chunks of data you would like to keep, while excluding portions of the recording that have large artifacts. To do this artifact correction, follow the steps below:
 - Select chunks of the data which do not have artifacts (i.e., chunks to KEEP) by moving the cursor on the plot to the start of the chunk and hitting the 'space-bar' on the keyboard
 - Then move the cursor on the plot to the end of the chunk and again hit the 'space-bar' on the keyboard 
