@@ -4,7 +4,7 @@ b. In this step, GuPPy will eliminate the first few seconds of data (set by user
 
 c. GuPPy will display the signals that have been extracted for the user to inspect. <be>
 
-_If everything looks good, you can proceed to the next step (Step 6)._ <be>
+_If everything looks good, you can proceed to the next step (Step 5)._ <be>
 
 If you see artifacts in the control and signal channel plot (as shown in the screenshot below), you can use GuPPy's artifact correction feature to select chunks of data you would like to keep, while excluding portions of the recording that have large artifacts. To do this artifact correction, follow the steps below:
 - Select chunks of the data which do not have artifacts (i.e., chunks to KEEP) by moving the cursor on the plot to the start of the chunk and hitting the 'space-bar' on the keyboard
@@ -22,4 +22,4 @@ e. After Artifacts removal, control and signal plot will look as shown below. Pl
 
 f. In artifacts removal, ΔF/F is calculated for all the chunks separately. All the chunks are concatenated together to get a final ΔF/F trace. Using this final ΔF/F trace, z-score is computed. <be>
 
-g. Now you can proceed to Step 6!
+g. Now you can proceed to Step 5!
