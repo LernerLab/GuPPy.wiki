@@ -14,7 +14,7 @@ e. Follow the example provided in the instructions on the left to enter more int
 - After your first use, GuPPy will remember your choices for previous saved storenames and generate a pop up menu to easily reselect them. <br>
 - If user wants to delete those previous choices which GuPPy has stored before, execute the following command in a new terminal window.
 ```
-rm .storesList.csv
+rm .storesList.json
 ```
 - Close the storenames pop-up when you are done with it.
 
