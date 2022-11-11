@@ -56,7 +56,7 @@ e. Input Parameters Options Explanation: <br>
 
 * _removeArtifacts?_ : Make this parameter **True** if there are artifacts you would like to remove. This parameter should initially be set as **False**
 
-* _removeArtifacts method_ : While doing artifacts removal, selecting "concatenate" will remove chunks selected by user and concatenate the remaining of good chunks together. Selecting "replace with NaN will replace" chunks selected by user with NaN values.
+* _removeArtifacts method_ : While doing artifacts removal, selecting "concatenate" will remove chunks selected by user and concatenate the remaining of good chunks together. Selecting "replace with NaN will replace" chunks selected by user with NaN values. Default is "concatenate"
 
 * _Z-score Parameters_ : GuPPy offers three different computational methods for calculating z-scores. The default is 'standard z-score' and we suggest leaving the default unless you have a specific reason to select another option ('baseline z-score' or 'modified z-score'). For a description of the options to help you decide, please see the ['Things to keep in mind'](https://github.com/LernerLab/GuPPy/wiki/Things-to-keep-in-mind) page of this Wiki.
 
