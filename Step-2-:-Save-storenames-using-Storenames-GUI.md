@@ -1,16 +1,18 @@
 a. Click on **Open Storenames GUI**. A separate 'Storenames GUI' window will pop up in a new tab for each folder selected for analysis. Save Storenames in all the windows as described in the next steps. <br>
 
-b. On the left, the folder name is displayed along with some basic instructions to save the storenames. Available storenames within the folder are auto-populated in a list. You need to select which of these storenames are to be analyzed from this folder <be> 
+b. On the left, the folder name is displayed along with some basic instructions to save the storenames. Available storenames within the folder are auto-populated in a list. You need to select which of these storenames are to be analyzed from this folder <br> 
 - if you used TDT Synapse to record data, these are the storenames you named in Synapse
 - if you used 'csv' files as the input, the storenames are the names of the csv files you provided 
 - if you used Neurophotometrics to record data, this step will read the data and convert them to different csv files and the storenames 
 are the names of those new csv files.
+- if you used Doric system to record data, this step will read the csv file or .doric files and the storenames are the names of column names or key names in case of .doric files.
 
 c. Select all the relevant storenames for analysis by adding them to the list on the right using the '>>' button. Add the storenames for all your fiber photometry data (signal and control channels) and for any timestamps you want to use for making PSTHs.
 
 d. Click 'Select Storenames' to populate the 'Selected Storenames' window below.
 
 e. Follow the example provided in the instructions on the left to enter more interpretable names for your storenames. <br> _Note: You must name your signal and control channels consistently for the analysis to work properly, following the naming conventions noted in the instructions on the left. Timestamps can be saved using any convention._ <br>
+- Storenames GUI has been designed to make sure user follow naming convention and user does not make many errors in the process.
 - After your first use, GuPPy will remember your choices for previous saved storenames and generate a pop up menu to easily reselect them. <br>
 - If user wants to delete those previous choices which GuPPy has stored before, execute the following command in a new terminal window.
 ```
