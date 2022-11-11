@@ -22,6 +22,8 @@ e. Input Parameters Options Explanation: <br>
 
 **Under Individual Analysis:**
 
+* _# of cores_ : Some of the modules in GuPPy use multiprocessing (meaning it tries to use all the cores in your machine so that processing is faster in parallel). Please try to keep it less than the number of cores in your machine.
+
 * _Combine Data?_ : Make this parameter **True** if you want to combine multiple files, for example when a recording was stopped and restarted mid-session.
 
 * _Isosbestic Control Channel?_ : Make this parameter **True** if you want to use an isosbestic control channel in your analysis. Make this parameter **False** if you do not want to use or don't have a control channel.
@@ -34,6 +36,8 @@ e. Input Parameters Options Explanation: <br>
 > * If the sampling rate is low, the user needs to change this window.<br>
 > * Neurophotometrics data is typically sampled at ~20 Hz. In that case, we suggest using a window of 5-10 datapoints
 
+* _Number of channels (Neurophotometrics only)_ : Neurophotometrics older version saves data in a csv file without "Flags" or "LedState". So, to determine the number of channels in the data, user needs to input it.
+
 * _z_score and/or ΔF/F? (PSTH)_ : This parameter determines whether z-score, ΔF/F, or both will be used to generate peri-stimulus time histograms (PSTHs)
 
 * _z_score and/or ΔF/F? (transients)_ : This parameter determines whether z-score, ΔF/F, or both will be used for transients detection
@@ -42,11 +46,22 @@ e. Input Parameters Options Explanation: <br>
 
 * _Moving Window for transients detection (int)_ : Transients in the z-score and/or ΔF/F are detected using this moving window. Default is 15 seconds. You may need to adjust this parameter for accurate peak detection depending on how frequent the transients in your data are.
 
+* _High Amplitude filtering threshold (HAFT) (transients detection)_ : High amplitude events greater than x times the MAD above the median are filtered out. Here, x is high amplitude filtering threshold. Default is 2.
+
+* _Transients detection threshold (TD Thresh)_ : Peaks with local maxima greater than x times the MAD above the median of the trace (after filtering high amplitude events) are detected as transients. Here, x is transients detection threshold. Default is 3.
+
+> Note:
+> High amplitude events—defined as events with amplitudes greater than x times the median absolute deviation (MAD) above the median of the moving window are filtered out and the median of the resultant trace is calculated. Here moving windows is Moving Window for transients detection and x is High Amplitude filtering threshold
+> Peaks with a local maxima greater than x times MAD above the median of of the resultant trace are counted as transients. Here, x is Transients detection threshold
+
 * _removeArtifacts?_ : Make this parameter **True** if there are artifacts you would like to remove. This parameter should initially be set as **False**
+
+* _removeArtifacts method_ : While doing artifacts removal, selecting "concatenate" will remove chunks selected by user and concatenate the remaining of good chunks together. Selecting "replace with NaN will replace" chunks selected by user with NaN values.
 
 * _Z-score Parameters_ : GuPPy offers three different computational methods for calculating z-scores. The default is 'standard z-score' and we suggest leaving the default unless you have a specific reason to select another option ('baseline z-score' or 'modified z-score'). For a description of the options to help you decide, please see the ['Things to keep in mind'](https://github.com/LernerLab/GuPPy/wiki/Things-to-keep-in-mind) page of this Wiki.
 
-* _PSTH Parameters_ : To plot peri-stimulus/event time histograms (PSTHs), set the window of time you would like to look at around each timestamp by entering the seconds before the timestamp to include (default is 10) and the seconds after (default is 20). The time interval parameter determines how far apart two timestamps must be to be counted (default is 2 seconds, so for example, if there are two timestamps that are only 1s apart in your data, only the first of these will be used in calculation of the PSTH if the time interval is set to 2). The time to bin PSTH trials parameter will bin the PSTH trials in that time window (default is 0 mins, in which case nothing will happen and all the data will be used to generate the PSTH. If the parameter is changed to 10 mins, for example, GuPPy will make PSTHs averaging trials in 10 min bins of time. The PSTHs for these different bins can then be visualized in the Visualization step.)
+* _PSTH Parameters_ : To plot peri-stimulus/event time histograms (PSTHs), set the window of time you would like to look at around each timestamp by entering the seconds before the timestamp to include (default is 10) and the seconds after (default is 20). The time interval parameter determines how far apart two timestamps must be to be counted (default is 2 seconds, so for example, if there are two timestamps that are only 1s apart in your data, only the first of these will be used in calculation of the PSTH if the time interval is set to 2).
+Compute Cross-correlation set as True will do cross-correlation of behavior event PSTHs between signal collected from different brain regions (DLS and DMS) or between different kind of signals (RCamp and GCamp). The time to bin PSTH trials parameter will bin the PSTH trials in that time window (default is 0 mins, in which case nothing will happen and all the data will be used to generate the PSTH. If the parameter is changed to 10 mins, for example, GuPPy will make PSTHs averaging trials in 10 min bins of time. The PSTHs for these different bins can then be visualized in the Visualization step.)
 
 * _Baseline Parameters_ : If values are entered here, GuPPy will do a baseline correction for each trial to be included in the PSTH, using the specified time window as the baseline period. The default is to use the 5s before the timestamp (-5s to 0s). The baseline time window must be within the PSTH time window selected above.
 
