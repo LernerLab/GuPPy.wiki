@@ -5,7 +5,8 @@ b. The Visualization GUI window will open in a new tab. In the Visualization GUI
 c. PSTH tab will look as shown below. In the PSTH tab, the user can visualize: <br>
 * PSTH mean trace plot 
 * All the PSTH traces with mean
-* Combined plots for multiple events  <be>
+* Combined plots for multiple events 
+* Any number of PSTH traces together based on user choice
 
 To view multiple events in the bottom plot, move available events to the right using the '>>' button. To remove events from the multiple events plot, using the '<<' button.
 
