@@ -10,13 +10,13 @@ b. After identifying folders of data to analyze, there are a number of input par
 c. After clicking 'Save to file', input parameters will be saved in all the folders you selected for the analysis which can be useful for future reference.<br>
 
 > **Note :**
-> * All analysis steps can be performed without saving input parameters. Saving of input parameters is for the user's convenience so that user can refer to it in the future
-> * removeArtifacts should be set to 'False' initially until you determine if there are artifacts requiring removal
+> * All analysis steps can be performed without saving input parameters. Saving of input parameters is for the user's convenience so that user can refer to it in the future.
+> * removeArtifacts should be set to 'False' initially until you determine if there are artifacts requiring removal.
 
 ![alt-text](https://github.com/LernerLab/GuPPy/blob/main/GuPPy/images/Input_Parameters_Individual.png)
 
 d. As shown in the screenshot, multiple recording sessions can be analyzed simultaneously if desired <br>
-_Note: selecting too many files at once may slow down processing speed_
+> Note: selecting too many files at once may slow down processing speed_
 
 e. Input Parameters Options Explanation: <br>
 
