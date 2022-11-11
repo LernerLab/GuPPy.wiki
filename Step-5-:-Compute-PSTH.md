@@ -4,9 +4,15 @@ b. After execution of this step, PSTH will be computed for each event.
 
 - The transients detection in z-score or/and ΔF/F will also be carried out.
 
+> **Note:**
+> * Parameters **Moving Window for transients detection**, **High Amplitude filtering threshold (HAFT)** and **Transients detection threshold (TD Thresh)** can be used based on your data for transients detection.
+> * There will always be some false-positives or false-negatives in the detection process.
+
 - The peak and area under the curve in the PSTH mean trace for each event will be computed as well.
 
 - The peak is found between the peak parameters set by the user in the Input Parameters GUI.
+
+- If **Compute Cross-correlation** is set to True, it will compute cross-correlation of behavior event PSTHs between signal collected from different brain regions (for example, DLS and DMS) or between different kind of signals (for example, RCamp and GCamp).
 
 - Area under curve is likewise found between the peak parameters set by the user in the Input Parameters GUI. It is computed using the trapezoidal method, beginning from the user-defined start time and continuing until the user-defined end time.
 
