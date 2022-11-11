@@ -7,10 +7,11 @@ a. In the individual analysis section of the GUI, navigate to the folder where y
 
 b. After identifying folders of data to analyze, there are a number of input paraments to specify based on what you would like to do. See below ('e') for an explanation of the different parameters you can set. Once you have selected your preferred options, save your Input Parameters file by clicking on the blue 'Save to file' button at the left hand side of the window. <br>
 
-c. After clicking 'Save to file', input parameters will be saved in all the folders you selected for the analysis.<br>
+c. After clicking 'Save to file', input parameters will be saved in all the folders you selected for the analysis which can be useful for future reference.<br>
 
-* If you change any options throughout the analysis, click the 'Save' button again to update the Input Parameters <br>
-_Note: removeArtifacts should be set to 'False' initially until you determine if there are artifacts requiring removal_
+> **Note :**
+> * All analysis steps can be performed without saving input parameters. Saving of input parameters is for the user's convenience so that user can refer to it in the future
+> * removeArtifacts should be set to 'False' initially until you determine if there are artifacts requiring removal
 
 ![alt-text](https://github.com/LernerLab/GuPPy/blob/main/GuPPy/images/Input_Parameters_Individual.png)
 
