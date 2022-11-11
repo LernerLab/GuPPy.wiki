@@ -50,9 +50,9 @@ e. Input Parameters Options Explanation: <br>
 
 * _Transients detection threshold (TD Thresh)_ : Peaks with local maxima greater than x times the MAD above the median of the trace (after filtering high amplitude events) are detected as transients. Here, x is transients detection threshold. Default is 3.
 
-> Note:<br>
-> High amplitude events—defined as events with amplitudes greater than x times the median absolute deviation (MAD) above the median of the moving window are filtered out and the median of the resultant trace is calculated. Here moving windows is Moving Window for transients detection and x is High Amplitude filtering threshold.
-> Peaks with a local maxima greater than x times MAD above the median of of the resultant trace are counted as transients. Here, x is Transients detection threshold.
+> **Note :**
+> * High amplitude events—defined as events with amplitudes greater than x times the median absolute deviation (MAD) above the median of the moving window are filtered out and the median of the resultant trace is calculated. Here moving windows is Moving Window for transients detection and x is High Amplitude filtering threshold.
+> * Peaks with a local maxima greater than x times MAD above the median of of the resultant trace are counted as transients. Here, x is Transients detection threshold.
 
 * _removeArtifacts?_ : Make this parameter **True** if there are artifacts you would like to remove. This parameter should initially be set as **False**
 
