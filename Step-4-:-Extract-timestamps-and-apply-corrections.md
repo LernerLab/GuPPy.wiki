@@ -14,12 +14,20 @@ If you see artifacts in the control and signal channel plot (as shown in the scr
 
 ![alt-text](https://github.com/LernerLab/GuPPy/blob/main/GuPPy/images/control_signal_chunk_selection.png)
 
-d. After selecting the chunks you want to keep, go back to the Input Parameters GUI and set the **removeArtifacts?** option to 'True', click **Save Input Parameters** and then click on the button **Extract timestamps and its correction** again <br>
+d. After selecting the chunks you want to keep, go back to the Input Parameters GUI and set the **removeArtifacts?** option to 'True', select **removeArtifacts method** and then click on the button **Extract timestamps and its correction** again <br>
 
-e. After Artifacts removal, control and signal plot will look as shown below. Please note that the plot is plotted by just concatenating all the selected chunks <br>
+> **Note:**
+> * Using **concatenate** method, all the selected chunks will be concatenated together.
+> * Using **replace with NaN** method, all the bad chunks (chunks with artifacts) will be replaced by NaN
+
+e. After Artifacts removal using **concatenate** method, control and signal plot will look as shown below. Please note that the plot is plotted by just concatenating all the selected chunks <br>
 
 ![alt-text](https://github.com/LernerLab/GuPPy/blob/main/GuPPy/images/control_signal_artifacts_removal.png)
 
-f. In artifacts removal, ΔF/F is calculated for all the chunks separately. All the chunks are concatenated together to get a final ΔF/F trace. Using this final ΔF/F trace, z-score is computed. <be>
+f. After Artifacts removal using **concatenate** method, control and signal will look as shown below.
+
+![alt-text](https://github.com/LernerLab/GuPPy/blob/main/GuPPy/images/artifacts_removal_replace_nan.png)
+
+g. In artifacts removal, ΔF/F is calculated for all the chunks separately. In case of **concatenate** method, all the chunks are concatenated together to get a final ΔF/F trace. In case of **replace with NaN** method, all the chunks will be shown separately and bad chunks with NaN values. Using this final ΔF/F trace, z-score is computed. <br>
 
 g. Now you can proceed to Step 5!
