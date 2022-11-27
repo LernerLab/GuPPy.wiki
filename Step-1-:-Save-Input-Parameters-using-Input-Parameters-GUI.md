@@ -10,19 +10,19 @@ b. After identifying folders of data to analyze, there are a number of input par
 c. After clicking 'Save to file', input parameters will be saved in all the folders you selected for the analysis which can be useful for future reference.<br>
 
 > **Note :**
-> * All analysis steps can be performed without saving input parameters. Saving of input parameters is for the user's convenience so that user can refer to it in the future.
+> * All analysis steps can be performed without saving input parameters. Saving of input parameters is for the user's convenience so that you can refer to it in the future.
 > * removeArtifacts should be set to 'False' initially until you determine if there are artifacts requiring removal.
 
 ![alt-text](https://github.com/LernerLab/GuPPy/blob/main/GuPPy/images/Input_Parameters_Individual.png)
 
 d. As shown in the screenshot, multiple recording sessions can be analyzed simultaneously if desired <br>
-> Note: selecting too many files at once may slow down processing speed_
+> Note: Selecting too many files at once may slow down processing speed. If the code is running slow try reducing the number of files you are trying to analyze at once, or increasing the cores used in the parameters settings (see below), checking that your computer has more cores to use.
 
 e. Input Parameters Options Explanation: <br>
 
 **Under Individual Analysis:**
 
-* _# of cores_ : Some of the modules in GuPPy use multiprocessing (meaning it tries to use all the cores in your machine so that processing is faster in parallel). Please try to keep it less than the number of cores in your machine.
+* _# of cores_ : Some of the modules in GuPPy use multiprocessing (meaning they try to use all the cores in your machine so that processing is faster). Do not set this number to more than the number of cores in your machine. You can see how many cores your computer has in System Information.
 
 * _Combine Data?_ : Make this parameter **True** if you want to combine multiple files, for example when a recording was stopped and restarted mid-session.
 
