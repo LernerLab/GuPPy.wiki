@@ -36,7 +36,7 @@ e. Input Parameters Options Explanation: <br>
 > * If the sampling rate is low, the user needs to change this window.<br>
 > * Neurophotometrics data is typically sampled at ~20 Hz. In that case, we suggest using a window of 5-10 datapoints
 
-* _Number of channels (Neurophotometrics only)_ : Neurophotometrics older version saves data in a csv file without "Flags" or "LedState". So, to determine the number of channels in the data, user needs to input it.
+* _Number of channels (Neurophotometrics only)_ : Neurophotometrics version 1 saves data in a csv file without "Flags" or "LedState". So, if you used an older Neurophotometrics system to record your data, you'll need to input the number of channels here since GuPPy cannot detect it automatically.
 
 * _z_score and/or ΔF/F? (PSTH)_ : This parameter determines whether z-score, ΔF/F, or both will be used to generate peri-stimulus time histograms (PSTHs)
 
@@ -46,13 +46,9 @@ e. Input Parameters Options Explanation: <br>
 
 * _Moving Window for transients detection (int)_ : Transients in the z-score and/or ΔF/F are detected using this moving window. Default is 15 seconds. You may need to adjust this parameter for accurate peak detection depending on how frequent the transients in your data are.
 
-* _High Amplitude filtering threshold (HAFT) (transients detection)_ : High amplitude events greater than x times the MAD above the median are filtered out. Here, x is high amplitude filtering threshold. Default is 2.
+* _High Amplitude filtering threshold (HAFT) (for transient detection)_ : For the transient detection function, GuPPy creates a baseline by filtering out high amplitude events, defined as events greater than x times the median absolute deviation (MAD) above the median. The median of the resulant trace is calculated and used in the next step of transient detection. Here, you can define x (the high amplitude filtering threshold). Default is 2.
 
-* _Transients detection threshold (TD Thresh)_ : Peaks with local maxima greater than x times the MAD above the median of the trace (after filtering high amplitude events) are detected as transients. Here, x is transients detection threshold. Default is 3.
-
-> **Note :**
-> * High amplitude events—defined as events with amplitudes greater than x times the median absolute deviation (MAD) above the median of the moving window are filtered out and the median of the resultant trace is calculated. Here moving windows is Moving Window for transients detection and x is High Amplitude filtering threshold.
-> * Peaks with a local maxima greater than x times MAD above the median of of the resultant trace are counted as transients. Here, x is Transients detection threshold.
+* _Transients detection threshold (TD Thresh)_ : Peaks with local maxima greater than x times the MAD above the median of the baseline trace (calculated using the above HAFT) are detected as transients. Here, you can define x (the transients detection threshold). Default is 3.
 
 * _removeArtifacts?_ : Make this parameter **True** if there are artifacts you would like to remove. This parameter should initially be set as **False**
 
