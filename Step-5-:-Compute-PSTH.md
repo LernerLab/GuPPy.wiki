@@ -5,8 +5,8 @@ b. After execution of this step, PSTH will be computed for each event.
 - The transients detection in z-score or/and ΔF/F will also be carried out.
 
 > **Note:**
-> * Parameters **Moving Window for transients detection**, **High Amplitude filtering threshold (HAFT)** and **Transients detection threshold (TD Thresh)** can be used based on your data for transients detection.
-> * There will always be some false-positives or false-negatives in the detection process.
+> * Parameters to adjust for transients detection are **Moving Window for transients detection**, **High Amplitude filtering threshold (HAFT)** and **Transients detection threshold (TD Thresh)**.
+> * There will always be some false-positives and false-negatives in the transients detection process. Adjust parameters and manually inspect results until you are satisfied, then apply the same parameters to all experiments in a dataset.
 
 - The peak and area under the curve in the PSTH mean trace for each event will be computed as well.
 
@@ -22,3 +22,4 @@ b. After execution of this step, PSTH will be computed for each event.
 
 ![alt-text](https://github.com/LernerLab/GuPPy/blob/main/GuPPy/images/transients_detection.png)
 
+- After viewing this data, you can adjust input parameters in Step 1 (save these parameters to file), then re-run Step 4 to check the results
