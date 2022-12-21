@@ -22,7 +22,7 @@ rm .storesList.json
 
 > _Note: There may be instances where you want to use a specific storename more than once. If that is the case:_
 > - There is a checkbox named 'Storenames to repeat'. When you check the checkbox, a new widget with two options as shown below will pop up <br>
-> ![alt-text](https://github.com/LernerLab/GuPPy/blob/main/GuPPy/images/Storenames_GUI.png)<br>
+> ![alt-text](https://github.com/LernerLab/GuPPy/blob/main/GuPPy/images/repeat_storenames.png)<br>
 > - At the top in the widget box, there is a bar named 'Select Storenames which you want more than once'. When you click that bar, a drop down menu will appear with all of the storenames from your collected data 
 > - Select the specific storename(s) that you want to use more than once <br>
 > - Below this bar, there is another bar named 'Number of times you want the above storename' <br>
