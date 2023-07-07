@@ -8,7 +8,7 @@ b. After execution of this step, a PSTH will be computed for each event.
 
 - Area-under-the-curve (AUC) is likewise found between the peak parameters set by the user in the input parameters step (Step 1). It is computed using the trapezoidal method, beginning from the user-defined start time and continuing until the user-defined end time.
 
-- If **Compute Cross-correlation** is set to True, GuPPy will compute cross-correlation of behavior event PSTHs between signals collected from different brain regions (for example, DLS and DMS) or between different kinds of signals (for example, red and green channels).
+- If **Compute Cross-correlation** is set to True, GuPPy will compute cross-correlation of behavior event PSTHs between signals collected from different brain regions (for example, DLS and DMS) or between different kinds of signals (for example, red and green channels). When using compute cross-correlation, please use remove artifacts method as "replace with NaN'.
 
 - All the outputs in this step are saved in the outputs folder (generated in Step 4 inside the folder of data you are analyzing) in either 'csv' or 'h5' format, which makes it easy for the user to access it in another programming language (such as MATLAB) if desired.
 
