@@ -1,7 +1,7 @@
 # GuPPy - Guided Photometry Analysis in Python
 
 * GuPPy installation instructions can be found via this link: [GuPPy Installation](https://github.com/LernerLab/GuPPy/blob/main/README.md) <br>
-* The current version of GuPPy is v1.1.4 and the Wiki instructions refer to this version <br>
+* The current version of GuPPy is v1.2.0 and the Wiki instructions refer to this version <br>
 
 ### Running GuPPy (after installation)
 a. Open Anaconda Prompt window (for windows) or open terminal window (for Mac or Linux) <br>
